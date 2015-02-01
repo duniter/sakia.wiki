@@ -2,12 +2,12 @@ Welcome to the cutecoin wiki!
 
 You'll find here various informations about the first client for ucoin.
 
-[Installation for users](https://github.com/ucoin-io/ucoin/wiki/Cutecoin-install)
+[Installation for users](https://github.com/ucoin-io/cutecoin/wiki/Cutecoin-install)
 
-[Getting started tutorial](https://github.com/ucoin-io/ucoin/wiki/Cutecoin-getting-started-tutorial)
+[Getting started tutorial](https://github.com/ucoin-io/cutecoin/wiki/Cutecoin-getting-started-tutorial)
 
-[Installation for developpers](https://github.com/ucoin-io/ucoin/wiki/Cutecoin-install-for-developpers)
+[Installation for developpers](https://github.com/ucoin-io/cutecoin/wiki/Cutecoin-install-for-developpers)
 
 
 
-[Ideas & Work in progress](https://github.com/ucoin-io/ucoin/wiki/Cutecoin-ideas)
+[Ideas & Work in progress](https://github.com/ucoin-io/cutecoin/wiki/Cutecoin-ideas)
