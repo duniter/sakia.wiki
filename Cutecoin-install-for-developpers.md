@@ -12,7 +12,7 @@ Apply to version 0.5+
     wget https://raw.github.com/pypa/pip/master/contrib/get-pip.py
     sudo python3 get-pip.py
 
-**2. Download and install pre-build debian packages of libsodium for Unbuntu**
+**2. Download and install pre-build debian packages of libsodium for Ubuntu**
 
 * 64 bits : http://archive.ubuntu.com/ubuntu/pool/universe/libs/libsodium/libsodium13_1.0.1-1_amd64.deb
 * 32 bits : http://archive.ubuntu.com/ubuntu/pool/universe/libs/libsodium/libsodium13_1.0.1-1_i386.deb
