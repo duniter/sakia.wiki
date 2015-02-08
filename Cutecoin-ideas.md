@@ -3,7 +3,7 @@
     | Money Name |
          |
     | Wallets | Transactions | Community | Informations |
-                     |             |            |
+                     |             |            
 
 ***
 
@@ -16,9 +16,3 @@
     | Community |
          |
     | Members | WoT | Charts |
-
-***
-
-    | Informations |
-           |
-    | Parameters | Charts |
