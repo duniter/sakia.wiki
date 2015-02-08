@@ -42,7 +42,11 @@ or download from this link
 
     export PYTHONPATH="${PYTHONPATH}:/cutecoin_install_path/src:/cutecoin_install_path/lib"
 
-**7. Run cutecoin main script**
+**7. Run cutecoin ressources generator**
+
+    python3 gen_resources.py 
+
+**8. Run cutecoin main script**
 
     python3 src/cutecoin/main.py
 
