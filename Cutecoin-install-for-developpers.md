@@ -41,7 +41,7 @@ or download from this link
 
 **6. Configure your PYTHONPATH environment variable**
 
-    export PYTHONPATH="${PYTHONPATH}:/YOUR_CUTECOIN_INSTALL_PATH/src:/YOUR_CUTECOIN_INSTALL_PATH/lib"
+    export PYTHONPATH=${PYTHONPATH}:/YOUR_CUTECOIN_INSTALL_PATH/src:/YOUR_CUTECOIN_INSTALL_PATH/lib
 
 **7. Run cutecoin ressources generator**
 
