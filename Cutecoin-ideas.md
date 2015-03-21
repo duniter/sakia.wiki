@@ -1,3 +1,4 @@
+##Recette version 0.9.0##
 ###Page accueil###
 * Icônes bouton page d'accueil tronqués.
 * Si je clique sur le lien download ou sur le bouton "plus d'infos", j'ai une erreur Qt :
