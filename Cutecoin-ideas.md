@@ -1,3 +1,68 @@
+###Page accueil###
+* Icônes bouton page d'accueil tronqués.
+* Si je clique sur le lien download ou sur le bouton "plus d'infos", j'ai une erreur Qt :
+
+
+     (process:25891): GLib-CRITICAL **: g_slice_set_config: assertion 'sys_page_size == 0' failed
+
+
+###Tables###
+* Harmoniser le look des headers des tables (caractères gras ?, hauteur, dégradé ?) .
+
+###Network###
+* Texte noir sur fond rouge trop sombre quand serveur down, éclaircir le rouge ou bien mettre en blanc la couleur du texte.
+* Le tri par défaut ne correspond pas au tri de la colonne pubkey qui contient la flèche de tri. 
+
+###Threads###
+* bug sur le watch blockchain :
+
+    Traceback (most recent call last):
+      File "/home/vit/Documents/dev/python/cutecoin/src/cutecoin/core/watching/blockchain.py", line 39, in watch
+        self.community.new_block_mined.emit(block_number)
+    TypeError: Community.new_block_mined[] signal has 0 argument(s) but 1 provided
+
+
+###Wallets###
+* L' unité de la colonne "amount" doit être affichée dans le header comme pour les transactions. (ne pas les répéter à chaque ligne)
+* Dans configure, j'ajoute un wallet et boum :
+
+Traceback (most recent call last):
+  File "/home/vit/Documents/dev/python/cutecoin/src/cutecoin/models/txhistory.py", line 159, in rowCount
+    return len(self.transfers)
+  File "/home/vit/Documents/dev/python/cutecoin/src/cutecoin/models/txhistory.py", line 156, in transfers
+    return self.account.transfers(self.community)
+  File "/home/vit/Documents/dev/python/cutecoin/src/cutecoin/core/account.py", line 262, in transfers
+    for transfer in w.transfers(community):
+  File "/home/vit/Documents/dev/python/cutecoin/src/cutecoin/core/wallet.py", line 408, in transfers
+    return self.caches[community.currency].transfers
+KeyError: 'meta_brouzouf'
+
+
+* bug menu contextuel sur un wallet :
+
+Traceback (most recent call last):
+  File "/home/vit/Documents/dev/python/cutecoin/src/cutecoin/gui/wallets_tab.py", line 126, in wallet_context_menu
+    menu = QMenu(model.data(index, Qt.DisplayRole), self)
+TypeError: arguments did not match any overloaded call:
+  QMenu(QWidget parent=None): argument 1 has unexpected type 'int'
+  QMenu(str, QWidget parent=None): argument 1 has unexpected type 'int'
+
+* L'affichage de "Your Web of Trust" est erroné (trop de certifications si on compare au graphe...), il ne faut pas compter les certifications expirées...
+* La création d'un wallet dérivé devrait être facile et accessible depuis l'onglet wallet (v1.0.0...).
+
+###Transactions###
+* Il faudrait ajouter les 2 totaux des colonnes payments/deposits et la différence entre les deux (balance), pour la sélection affichée. (1.0.0...)
+
+###Community###
+* L'icône de l'onglet community ressemble à un gif de chargement... Peut-être réutiliser celui de l'onglet "members" que est plus parlant.
+
+
+
+
+
+
+
+---
 ### Structure (Work in progress...)
 
     | Money Name |
