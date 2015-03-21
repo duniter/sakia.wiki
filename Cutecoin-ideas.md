@@ -26,26 +26,26 @@
 * L' unité de la colonne "amount" doit être affichée dans le header comme pour les transactions. (ne pas les répéter à chaque ligne)
 * Dans configure, j'ajoute un wallet et boum :
 
-> Traceback (most recent call last):
->   File "/home/vit/Documents/dev/python/cutecoin/src/cutecoin/models/txhistory.py", line 159, in rowCount
->     return len(self.transfers)
->   File "/home/vit/Documents/dev/python/cutecoin/src/cutecoin/models/txhistory.py", line 156, in transfers
->     return self.account.transfers(self.community)
->   File "/home/vit/Documents/dev/python/cutecoin/src/cutecoin/core/account.py", line 262, in transfers
->     for transfer in w.transfers(community):
->   File "/home/vit/Documents/dev/python/cutecoin/src/cutecoin/core/wallet.py", line 408, in transfers
->     return self.caches[community.currency].transfers
-> KeyError: 'meta_brouzouf'
+>     Traceback (most recent call last):
+>       File "/home/vit/Documents/dev/python/cutecoin/src/cutecoin/models/txhistory.py", line 159, in rowCount
+>         return len(self.transfers)
+>       File "/home/vit/Documents/dev/python/cutecoin/src/cutecoin/models/txhistory.py", line 156, in transfers
+>         return self.account.transfers(self.community)
+>       File "/home/vit/Documents/dev/python/cutecoin/src/cutecoin/core/account.py", line 262, in transfers
+>         for transfer in w.transfers(community):
+>       File "/home/vit/Documents/dev/python/cutecoin/src/cutecoin/core/wallet.py", line 408, in transfers
+>         return self.caches[community.currency].transfers
+>     KeyError: 'meta_brouzouf'
 
 
 * bug menu contextuel sur un wallet :
 
-> Traceback (most recent call last):
->   File "/home/vit/Documents/dev/python/cutecoin/src/cutecoin/gui/wallets_tab.py", line 126, in wallet_context_menu
->     menu = QMenu(model.data(index, Qt.DisplayRole), self)
-> TypeError: arguments did not match any overloaded call:
->   QMenu(QWidget parent=None): argument 1 has unexpected type 'int'
->   QMenu(str, QWidget parent=None): argument 1 has unexpected type 'int'
+>     Traceback (most recent call last):
+>       File "/home/vit/Documents/dev/python/cutecoin/src/cutecoin/gui/wallets_tab.py", line 126, in wallet_context_menu
+>         menu = QMenu(model.data(index, Qt.DisplayRole), self)
+>     TypeError: arguments did not match any overloaded call:
+>       QMenu(QWidget parent=None): argument 1 has unexpected type 'int'
+>       QMenu(str, QWidget parent=None): argument 1 has unexpected type 'int'
 
 * L'affichage de "Your Web of Trust" est erroné (trop de certifications si on compare au graphe...), il ne faut pas compter les certifications expirées...
 * La création d'un wallet dérivé devrait être facile et accessible depuis l'onglet wallet (v1.0.0...).
