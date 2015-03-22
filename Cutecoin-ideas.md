@@ -6,10 +6,6 @@
 >      
 >      (process:25891): GLib-CRITICAL **: g_slice_set_config: assertion 'sys_page_size == 0' failed
 
-
-###Tables###
-* Harmoniser le look des headers des tables (caractères gras) .
-
 ###Network###
 * Texte noir sur fond rouge trop sombre quand serveur down, éclaircir le rouge ou bien mettre en blanc la couleur du texte.
 * Le tri par défaut ne correspond pas au tri de la colonne pubkey qui contient la flèche de tri. 
