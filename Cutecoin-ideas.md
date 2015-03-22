@@ -1,17 +1,17 @@
 ##Recette version 0.9.0##
 ###Page accueil###
-* Icônes bouton page d'accueil tronqués.
+* **X** Icônes bouton page d'accueil tronqués.
 * Si je clique sur le lien download ou sur le bouton "plus d'infos", j'ai une erreur Qt :
 
 >      
 >      (process:25891): GLib-CRITICAL **: g_slice_set_config: assertion 'sys_page_size == 0' failed
 
 ###Network###
-* Texte noir sur fond rouge trop sombre quand serveur down, éclaircir le rouge ou bien mettre en blanc la couleur du texte.
-* Le tri par défaut ne correspond pas au tri de la colonne pubkey qui contient la flèche de tri. 
+* **X** Texte noir sur fond rouge trop sombre quand serveur down, éclaircir le rouge ou bien mettre en blanc la couleur du texte.
+* **X** Le tri par défaut ne correspond pas au tri de la colonne pubkey qui contient la flèche de tri. 
 
 ###Threads###
-* bug sur le watch blockchain :
+* **X** Bug sur le watch blockchain :
 
 >     Traceback (most recent call last):
 >       File "/home/vit/Documents/dev/python/cutecoin/src/cutecoin/core/watching/blockchain.py", line 39, in watch
@@ -46,6 +46,8 @@
 
 * L'affichage de "Your Web of Trust" est erroné (trop de certifications si on compare au graphe...), il ne faut pas compter les certifications expirées...
 * La création d'un wallet dérivé devrait être facile et accessible depuis l'onglet wallet (v1.0.0...).
+* Si je fais un transfert entre 2 wallets. Il est affiché en italique. Je vais dans Account/Configure et j'ajoute un nouveau Wallet. La page d'accueil recharge le compte complètement et je perds mon transfert !
+* Si je vais dans Account/Configure, next, je ne fais rien, puis annuler, le compte est quand même rechargé...
 
 ###Transactions###
 * Il faudrait ajouter les 2 totaux des colonnes payments/deposits et la différence entre les deux (balance), pour la sélection affichée. (1.0.0...)
