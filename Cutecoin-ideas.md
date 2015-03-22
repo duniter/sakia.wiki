@@ -21,7 +21,7 @@
 
 ###Wallets###
 * L' unité de la colonne "amount" doit être affichée dans le header comme pour les transactions. (ne pas les répéter à chaque ligne)
-* Dans configure, j'ajoute un wallet et boum :
+* **X** Dans configure, j'ajoute un wallet et boum :
 
 >     Traceback (most recent call last):
 >       File "/home/vit/Documents/dev/python/cutecoin/src/cutecoin/models/txhistory.py", line 159, in rowCount
@@ -34,8 +34,7 @@
 >         return self.caches[community.currency].transfers
 >     KeyError: 'meta_brouzouf'
 
-
-* bug menu contextuel sur un wallet :
+* **X** Bug menu contextuel sur un wallet :
 
 >     Traceback (most recent call last):
 >       File "/home/vit/Documents/dev/python/cutecoin/src/cutecoin/gui/wallets_tab.py", line 126, in wallet_context_menu
@@ -54,12 +53,6 @@
 
 ###Community###
 * L'icône de l'onglet community ressemble à un gif de chargement... Peut-être réutiliser celui de l'onglet "members" que est plus parlant.
-
-
-
-
-
-
 
 ---
 ### Structure (Work in progress...)
