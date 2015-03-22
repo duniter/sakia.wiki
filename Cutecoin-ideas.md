@@ -8,7 +8,7 @@
 
 
 ###Tables###
-* Harmoniser le look des headers des tables (caractères gras ?, hauteur, dégradé ?) .
+* Harmoniser le look des headers des tables (caractères gras) .
 
 ###Network###
 * Texte noir sur fond rouge trop sombre quand serveur down, éclaircir le rouge ou bien mettre en blanc la couleur du texte.
