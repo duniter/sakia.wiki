@@ -3,18 +3,18 @@
 #### Certification non-membre ####
 
 >
-Traceback (most recent call last):
-  File "/home/inso/code/ucoin/cutecoin/src/cutecoin/gui/wot_tab.py", line 143, in member_informations
-    self.parent.member_informations(person)
-  File "/home/inso/code/ucoin/cutecoin/src/cutecoin/gui/community_tab.py", line 114, in member_informations
-    dialog = MemberDialog(self.account, self.community, person)
-  File "/home/inso/code/ucoin/cutecoin/src/cutecoin/gui/member.py", line 26, in __init__
-    join_date = self.person.get_join_date(self.community)
-  File "/home/inso/code/ucoin/cutecoin/src/cutecoin/core/person.py", line 52, in __call__
-    value = self.func(inst, community)
-  File "/home/inso/code/ucoin/cutecoin/src/cutecoin/core/person.py", line 222, in get_join_date
-    raise MembershipNotFoundError(self.pubkey, community.name)
-cutecoin.tools.exceptions.MembershipNotFoundError: Erro
+    Traceback (most recent call last):
+      File "/home/inso/code/ucoin/cutecoin/src/cutecoin/gui/wot_tab.py", line 143, in member_informations
+        self.parent.member_informations(person)
+      File "/home/inso/code/ucoin/cutecoin/src/cutecoin/gui/community_tab.py", line 114, in member_informations
+        dialog = MemberDialog(self.account, self.community, person)
+      File "/home/inso/code/ucoin/cutecoin/src/cutecoin/gui/member.py", line 26, in __init__
+        join_date = self.person.get_join_date(self.community)
+      File "/home/inso/code/ucoin/cutecoin/src/cutecoin/core/person.py", line 52, in __call__
+        value = self.func(inst, community)
+      File "/home/inso/code/ucoin/cutecoin/src/cutecoin/core/person.py", line 222, in get_join_date
+        raise MembershipNotFoundError(self.pubkey, community.name)
+    cutecoin.tools.exceptions.MembershipNotFoundError: Erro
 
 ###Page accueil###
 * **X** Icônes bouton page d'accueil tronqués.
