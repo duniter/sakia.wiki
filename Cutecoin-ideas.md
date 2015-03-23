@@ -1,7 +1,7 @@
 ##Recette version 0.9.0##
 ### Bugs ###
 #### Certification non-membre ####
-
+**X**
 >
     Traceback (most recent call last):
       File "/home/inso/code/ucoin/cutecoin/src/cutecoin/gui/wot_tab.py", line 143, in member_informations
