@@ -63,6 +63,7 @@
 * L'affichage de "Your Web of Trust" est erroné (trop de certifications si on compare au graphe...), il ne faut pas compter les certifications expirées...
 * La création d'un wallet dérivé devrait être facile et accessible depuis l'onglet wallet (v1.0.0...).
 * Si je fais un transfert entre 2 wallets. Il est affiché en italique. Je vais dans Account/Configure et j'ajoute un nouveau Wallet. La page d'accueil recharge le compte complètement et je perds mon transfert !
+  * Inso: Should transfers between wallets be displayed in the first place ?
 * Si je vais dans Account/Configure, next, je ne fais rien, puis annuler, le compte est quand même rechargé...
   * Inso : Fixed in current dev branch ?
 
