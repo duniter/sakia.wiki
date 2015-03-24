@@ -64,6 +64,7 @@
 * La création d'un wallet dérivé devrait être facile et accessible depuis l'onglet wallet (v1.0.0...).
 * Si je fais un transfert entre 2 wallets. Il est affiché en italique. Je vais dans Account/Configure et j'ajoute un nouveau Wallet. La page d'accueil recharge le compte complètement et je perds mon transfert !
 * Si je vais dans Account/Configure, next, je ne fais rien, puis annuler, le compte est quand même rechargé...
+  * Inso : Fixed in current dev branch ?
 
 ###Transactions###
 * Il faudrait ajouter les 2 totaux des colonnes payments/deposits et la différence entre les deux (balance), pour la sélection affichée. (1.0.0...)
