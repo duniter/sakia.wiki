@@ -37,7 +37,7 @@
 
 
 ###Wallets###
-* L' unité de la colonne "amount" doit être affichée dans le header comme pour les transactions. (ne pas les répéter à chaque ligne)
+* **X** L' unité de la colonne "amount" doit être affichée dans le header comme pour les transactions. (ne pas les répéter à chaque ligne)
 * **X** Dans configure, j'ajoute un wallet et boum :
 
 >     Traceback (most recent call last):
