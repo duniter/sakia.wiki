@@ -6,6 +6,7 @@ Apply to version 0.5+
 **1. Install python3 dependencies**
 
     sudo apt-get install python3-pyqt5
+    sudo apt-get install python3-pyqt5.qtsvg
     sudo apt-get install pyqt5-dev-tools
     sudo apt-get remove python3-pip # only if it is already installed...
 
