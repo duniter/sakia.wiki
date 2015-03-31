@@ -70,7 +70,7 @@
 * Il faudrait ajouter les 2 totaux des colonnes payments/deposits et la différence entre les deux (balance), pour la sélection affichée. (1.0.0...)
 
 ###Community###
-* L'icône de l'onglet community ressemble à un gif de chargement... Peut-être réutiliser celui de l'onglet "members" que est plus parlant.
+* **X** L'icône de l'onglet community ressemble à un gif de chargement... Peut-être réutiliser celui de l'onglet "members" que est plus parlant.
 
 ---
 ### Structure (Work in progress...)
