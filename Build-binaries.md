@@ -30,7 +30,8 @@ In the cutecoin folder :
 
     python3 setup.py build_exe
     
-The binary executable command cutecoin should be in the `build` folder
+The binary executable command cutecoin should be in the `build` folder.
+
 Example : 
 
     build/exe.linux-i686-3.4/cutecoin
