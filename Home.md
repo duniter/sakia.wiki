@@ -10,4 +10,6 @@ You'll find here various informations about the first client for ucoin.
 
 [Build binaries](https://github.com/ucoin-io/cutecoin/wiki/Build-binaries)
 
+[Build libsodium Ubuntu packages](https://github.com/ucoin-io/cutecoin/wiki/Create-libsodium-packages-on-Ubuntu)
+
 [Ideas & Work in progress](https://github.com/ucoin-io/cutecoin/wiki/Cutecoin-ideas)
