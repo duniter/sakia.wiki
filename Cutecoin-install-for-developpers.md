@@ -17,7 +17,14 @@ Apply to version 0.5+
 **2. Download and install pre-build debian packages of libsodium for Ubuntu**
 
 * 64 bits : http://archive.ubuntu.com/ubuntu/pool/universe/libs/libsodium/libsodium13_1.0.1-1_amd64.deb
+    
+    wget http://archive.ubuntu.com/ubuntu/pool/universe/libs/libsodium/libsodium13_1.0.1-1_amd64.deb
+    dpkg -i libsodium13_1.0.1-1_amd64.deb
+
 * 32 bits : http://archive.ubuntu.com/ubuntu/pool/universe/libs/libsodium/libsodium13_1.0.1-1_i386.deb
+    
+    wget http://archive.ubuntu.com/ubuntu/pool/universe/libs/libsodium/libsodium13_1.0.1-1_i386.deb
+    dpkg -i libsodium13_1.0.1-1_i386.deb
 
 **3. Install python packages :**
     
@@ -51,34 +58,6 @@ or download from this link
 **8. Run cutecoin main script**
 
     python3 src/cutecoin/main.py
-
-----------
-**Install cx_freeze to build your own binaries**
-
-Install python3 dependencies
-
-    sudo apt-get install python3-dev
-    sudo apt-get install libssl-dev
-
-Install cx_freeze source
-
-    mkdir cx-freeze; cd cx-freeze; apt-get source cx-freeze
-
-Build and install...
-
-    python3 setup.py build
-    sudo python3 setup.py install
-
-The installed command is `cxfreeze`
-
-*If a problem occur during the build, edit `setup.py` and change the line*
-
-        if not vars.get("Py_ENABLE_SHARED", 0):
-
-*to*
-
-       If True:
-
 ----------
 
  **You can create yourself libsodium debian packages on ubuntu :** 
