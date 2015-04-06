@@ -17,14 +17,16 @@ Apply to version 0.5+
 **2. Download and install pre-build debian packages of libsodium for Ubuntu**
 
 * 64 bits : http://archive.ubuntu.com/ubuntu/pool/universe/libs/libsodium/libsodium13_1.0.1-1_amd64.deb
-    
-    wget http://archive.ubuntu.com/ubuntu/pool/universe/libs/libsodium/libsodium13_1.0.1-1_amd64.deb
-    dpkg -i libsodium13_1.0.1-1_amd64.deb
+
+
+     wget http://archive.ubuntu.com/ubuntu/pool/universe/libs/libsodium/libsodium13_1.0.1-1_amd64.deb
+     dpkg -i libsodium13_1.0.1-1_amd64.deb
+
 
 * 32 bits : http://archive.ubuntu.com/ubuntu/pool/universe/libs/libsodium/libsodium13_1.0.1-1_i386.deb
-    
-    wget http://archive.ubuntu.com/ubuntu/pool/universe/libs/libsodium/libsodium13_1.0.1-1_i386.deb
-    dpkg -i libsodium13_1.0.1-1_i386.deb
+
+     wget http://archive.ubuntu.com/ubuntu/pool/universe/libs/libsodium/libsodium13_1.0.1-1_i386.deb
+     dpkg -i libsodium13_1.0.1-1_i386.deb
 
 **3. Install python packages :**
     
