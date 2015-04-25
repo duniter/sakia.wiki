@@ -1,4 +1,4 @@
-Ubuntu 14.04+ install.
+### Ubuntu 14.04+ install
 
 Apply to Cutecoin version 0.5+
  
