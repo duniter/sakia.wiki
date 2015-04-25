@@ -10,7 +10,9 @@ Apply to Cutecoin version 0.5+
     sudo apt-get install python3-pyqt5
     sudo apt-get install python3-pyqt5.qtsvg
     sudo apt-get install pyqt5-dev-tools
-    sudo apt-get remove python3-pip # only if it is already installed...
+
+    # only if pip3 is already installed...
+    sudo apt-get remove python3-pip 
 
     # get latest version of pip3 to work with latest version of requests...
     wget https://raw.github.com/pypa/pip/master/contrib/get-pip.py
