@@ -1,4 +1,6 @@
-Apply to version 0.5+
+Ubuntu 14.04+ install.
+
+Apply to Cutecoin version 0.5+
  
  - You need python3 installed
  - Use pip3 not pip
