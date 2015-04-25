@@ -23,12 +23,12 @@ Apply to Cutecoin version 0.5+
 64 bits :
 
       wget http://archive.ubuntu.com/ubuntu/pool/universe/libs/libsodium/libsodium13_1.0.1-1_amd64.deb
-      dpkg -i libsodium13_1.0.1-1_amd64.deb
+      sudo dpkg -i libsodium13_1.0.1-1_amd64.deb
 
 32 bits :
 
      wget http://archive.ubuntu.com/ubuntu/pool/universe/libs/libsodium/libsodium13_1.0.1-1_i386.deb
-     dpkg -i libsodium13_1.0.1-1_i386.deb
+     sudo dpkg -i libsodium13_1.0.1-1_i386.deb
 
 **3. Install python packages :**
     
