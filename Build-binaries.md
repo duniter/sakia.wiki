@@ -7,6 +7,8 @@ Install python3 dependencies
 
 Install cx_freeze source
 
+    sudo apt-get install dpkg-dev
+
     mkdir cx-freeze; cd cx-freeze; apt-get source cx-freeze
 
 Build and install...
