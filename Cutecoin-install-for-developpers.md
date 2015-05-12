@@ -60,6 +60,10 @@ or download from this link
 
     python3 gen_resources.py 
 
-**8. Run cutecoin main script**
+**8. Run cutecoin translations generator**
+
+    python3 gen_translations.py
+
+**9. Run cutecoin**
 
     python3 src/cutecoin/main.py
