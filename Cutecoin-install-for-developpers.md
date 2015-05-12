@@ -1,6 +1,6 @@
 ### Ubuntu 14.04+ install
 
-Apply to Cutecoin version 0.5+
+Apply to Cutecoin version 0.10+
  
  - You need python3 installed
  - Use pip3 not pip
@@ -10,6 +10,7 @@ Apply to Cutecoin version 0.5+
     sudo apt-get install python3-pyqt5
     sudo apt-get install python3-pyqt5.qtsvg
     sudo apt-get install pyqt5-dev-tools
+    sudo apt-get install qttools5-dev-tools
 
     # only if pip3 is already installed...
     sudo apt-get remove python3-pip 
