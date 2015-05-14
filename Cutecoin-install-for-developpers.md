@@ -11,6 +11,7 @@ Apply to Cutecoin version 0.10+
     sudo apt-get install python3-pyqt5.qtsvg
     sudo apt-get install pyqt5-dev-tools
     sudo apt-get install qttools5-dev-tools
+    sudo apt-get install python3-notify2
 
     # only if pip3 is already installed...
     sudo apt-get remove python3-pip 
