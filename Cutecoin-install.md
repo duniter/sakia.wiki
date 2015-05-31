@@ -9,7 +9,7 @@ Installation of cutecoin from the binary releases...
 * 64 bits : http://archive.ubuntu.com/ubuntu/pool/universe/libs/libsodium/libsodium13_1.0.1-1_amd64.deb
 * 32 bits : http://archive.ubuntu.com/ubuntu/pool/universe/libs/libsodium/libsodium13_1.0.1-1_i386.deb
 
-**2.2 For Fedora, install dependencies
+**2.2 For Fedora, install dependencies**
 ```bash
 sudo dnf install libsodium qt5-qtsvg
 ```
