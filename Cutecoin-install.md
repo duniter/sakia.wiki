@@ -13,6 +13,7 @@ Installation of cutecoin from the binary releases...
 ```bash
 sudo dnf install libsodium qt5-qtsvg
 ```
+Then run Ubuntu binary.
 
 **3. Follow this tutorial**
 
