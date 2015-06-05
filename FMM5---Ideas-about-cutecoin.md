@@ -18,3 +18,4 @@ __Later__
 * Changer de référentiel par la vue uniquement
 * Penser à l'intégration de nouveau référentiel dans cutecoin
 * A terme, ajouter des graphs sur les paramètres de la monnaie
+* pylibscrypt frop pip works for windows, use it instead of the one in lib/
