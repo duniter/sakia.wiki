@@ -5,3 +5,10 @@
 * If a home page really must be displayed before wallet, it should be the network page.
 * Add graphs showing wallet stock evolution, members, monetary mass...
 * Choose a standard for wallets, derivative wallets, accounts (with ucoin-android-apps)
+* (French)
+* Ne pas afficher les balance/crédit/débit que pour les unités
+* Améliorer la vue WOT
+* Changer de référentiel par la vue uniquement
+* Penser à l'intégration de nouveau référentiel dans cutecoin
+* A terme, ajouter des graphs sur les paramètres de la monnaie
+* Attention à l'affichage des valeurs en fonction des référentiels
