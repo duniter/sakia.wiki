@@ -1,14 +1,19 @@
+__0.10__
+
 * Move About menu in a Help menu like other software.
 * First menu should be a file menu, with import/export.
+* Ne pas afficher les balance/crédit/débit que pour les unités
+* Attention à l'affichage des valeurs en fonction des référentiels
+
+__Later__
+
 * Preferences should have more elements and maybe tabs by categories.
 * Add a crud action menu on servers on the network page.
 * If a home page really must be displayed before wallet, it should be the network page.
 * Add graphs showing wallet stock evolution, members, monetary mass...
 * Choose a standard for wallets, derivative wallets, accounts (with ucoin-android-apps)
 * (French)
-* Ne pas afficher les balance/crédit/débit que pour les unités
 * Améliorer la vue WOT
 * Changer de référentiel par la vue uniquement
 * Penser à l'intégration de nouveau référentiel dans cutecoin
 * A terme, ajouter des graphs sur les paramètres de la monnaie
-* Attention à l'affichage des valeurs en fonction des référentiels
