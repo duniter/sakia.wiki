@@ -19,3 +19,7 @@ __Later__
 * Penser à l'intégration de nouveau référentiel dans cutecoin
 * A terme, ajouter des graphs sur les paramètres de la monnaie
 * pylibscrypt frop pip works for windows, use it instead of the one in lib/
+* qrcode + uri ucoin
+
+__Architecture__
+* Implements cutecoin with the form of "dependances injections"
