@@ -14,6 +14,7 @@ __Later__
 * Add graphs showing wallet stock evolution, members, monetary mass...
 * Choose a standard for wallets, derivative wallets, accounts (with ucoin-android-apps)
 * (French)
+
 * Améliorer la vue WOT
 * Changer de référentiel par la vue uniquement
 * Penser à l'intégration de nouveau référentiel dans cutecoin
@@ -23,3 +24,11 @@ __Later__
 
 __Architecture__
 * Implements cutecoin with the form of "dependances injections"
+
+bugs FMM5:
+* builds windows ask for python dll, need to install python to work...
+* affichage infos en quantitatif à somme null faux, voir www.metab.ucoin.io... qui a les bons
+ne pas afficher à T mais T-1
+* moyenne des DU fausse (doit être 10 et pas 11 à 10%)
+* refs à somme nulle, la séparation par un tiret se confond avec le moins négatif. mettre un point virgule qui est la norme.
+* sur la page portefeuille, votre part et sur la page infos.
