@@ -3,6 +3,8 @@
     sudo dnf install libsodium qt5-qtsvg python3-qt5 qt5-qttools \
     qt5-qttools-devel python3-qt5-devel notify-python qtchooser
 
+    pip3 install notify2
+
 Then go step 3.
 
 ### Ubuntu 14.04+ install
