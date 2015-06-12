@@ -14,11 +14,8 @@ Apply to Cutecoin version 0.10+
 
 **1. Install python3 dependencies**
 
-    sudo apt-get install python3-pyqt5
-    sudo apt-get install python3-pyqt5.qtsvg
-    sudo apt-get install pyqt5-dev-tools
-    sudo apt-get install qttools5-dev-tools
-    sudo apt-get install python3-notify2
+    sudo apt-get install python3-pyqt5 python3-pyqt5.qtsvg \
+    pyqt5-dev-tools qttools5-dev-tools python3-notify2
 
     # only if pip3 is already installed...
     sudo apt-get remove python3-pip 
@@ -52,11 +49,11 @@ Apply to Cutecoin version 0.10+
 
     >> from libnacl.sign import Signer
 
-**5. Install cutecoin repository**
+**5. Download CuteCoin**
 
     git clone https://github.com/ucoin-io/cutecoin
 
-or download from this link
+or from this link
 
     https://github.com/ucoin-io/cutecoin/archive/master.zip
 
