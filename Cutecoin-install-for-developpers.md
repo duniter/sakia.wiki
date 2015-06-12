@@ -1,7 +1,7 @@
 ### Fedora 22+ install
 
     sudo dnf install libsodium qt5-qtsvg python3-qt5 qt5-qttools \
-    qt5-qttools-devel python3-qt5-devel notify-python qtchooser
+    qt5-qttools-devel python3-qt5-devel qtchooser
 
     pip3 install notify2
 
