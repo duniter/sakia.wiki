@@ -3,7 +3,7 @@
     sudo dnf install libsodium qt5-qtsvg python3-qt5 qt5-qttools \
     qt5-qttools-devel python3-qt5-devel notify-python qtchooser
 
-Go to step 3.
+Then go step 3.
 
 ### Ubuntu 14.04+ install
 
@@ -17,14 +17,14 @@ Apply to Cutecoin version 0.10+
     sudo apt-get install python3-pyqt5 python3-pyqt5.qtsvg \
     pyqt5-dev-tools qttools5-dev-tools python3-notify2
 
-    # only if pip3 is already installed...
+    # only if pip3 is already installed…
     sudo apt-get remove python3-pip 
 
     # get latest version of pip3 to work with latest version of requests...
     wget https://raw.github.com/pypa/pip/master/contrib/get-pip.py
     sudo python3 get-pip.py
 
-**2. Download and install pre-build debian packages of libsodium for Ubuntu**
+**2. Download and install pre-build Debian packages of libsodium for Ubuntu**
 
 64 bits:
 
@@ -61,14 +61,16 @@ or from this link
 
     export PYTHONPATH=${PYTHONPATH}:/YOUR_CUTECOIN_INSTALL_PATH/src:/YOUR_CUTECOIN_INSTALL_PATH/lib
 
-**7. Run cutecoin ressources generator**
+Add this line to your ~/.bashrc to save it.
+
+**7. Run Cutecoin ressources generator**
 
     python3 gen_resources.py 
 
-**8. Run cutecoin translations generator**
+**8. Run Cutecoin translations generator**
 
     python3 gen_translations.py
 
-**9. Run cutecoin**
+**9. Run Cutecoin**
 
     python3 src/cutecoin/main.py
