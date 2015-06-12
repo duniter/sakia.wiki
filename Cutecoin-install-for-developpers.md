@@ -1,3 +1,10 @@
+### Fedora 22+ install
+
+    sudo dnf install libsodium qt5-qtsvg install python3-qt5 qt5-qttools \
+    qt5-qttools-devel python3-qt5-devel notify-python qtchooser
+
+Go to step 3.
+
 ### Ubuntu 14.04+ install
 
 Apply to Cutecoin version 0.10+
