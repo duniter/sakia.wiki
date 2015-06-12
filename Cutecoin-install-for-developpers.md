@@ -29,24 +29,24 @@ Apply to Cutecoin version 0.10+
 
 **2. Download and install pre-build debian packages of libsodium for Ubuntu**
 
-64 bits :
+64 bits:
 
       wget http://archive.ubuntu.com/ubuntu/pool/universe/libs/libsodium/libsodium13_1.0.1-1_amd64.deb
       sudo dpkg -i libsodium13_1.0.1-1_amd64.deb
 
-32 bits :
+32 bits:
 
      wget http://archive.ubuntu.com/ubuntu/pool/universe/libs/libsodium/libsodium13_1.0.1-1_i386.deb
      sudo dpkg -i libsodium13_1.0.1-1_i386.deb
 
-**3. Install python packages :**
+**3. Install python packages:**
     
     sudo pip3 install base58
     sudo pip3 install pylibscrypt
     sudo pip3 install libnacl
     sudo pip3 install requests --upgrade
 
-**4. Run python in root and import the libnacl lib to build it :**
+**4. Run python in root and import the libnacl lib to build it:**
 
     sudo python3
 
