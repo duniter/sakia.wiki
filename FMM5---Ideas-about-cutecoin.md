@@ -1,9 +1,13 @@
 __0.10__
 
-* Move About menu in a Help menu like other software.
-* First menu should be a file menu, with import/export.
-* Ne pas afficher les balance/crédit/débit que pour les unités
-* Attention à l'affichage des valeurs en fonction des référentiels
+* Move About menu in a Help menu like other software. - OK
+* First menu should be a file menu, with import/export. - OK
+* Ne pas afficher les balance/crédit/débit que pour les unités - OK
+* Attention à l'affichage des valeurs en fonction des référentiels - OK
+* Affichage infos en quantitatif à somme null faux, voir www.metab.ucoin.io... qui a les bons
+ne pas afficher à T mais T-1 - OK
+* moyenne des DU fausse (doit être 10 et pas 11 à 10%) - OK
+* refs à somme nulle, la séparation par un tiret se confond avec le moins négatif. mettre un point virgule qui est la norme. - OK
 
 __Later__
 
@@ -25,10 +29,5 @@ __Later__
 __Architecture__
 * Implements cutecoin with the form of "dependances injections"
 
-bugs FMM5:
+__bugs FMM5__
 * builds windows ask for python dll, need to install python to work...
-* affichage infos en quantitatif à somme null faux, voir www.metab.ucoin.io... qui a les bons
-ne pas afficher à T mais T-1
-* moyenne des DU fausse (doit être 10 et pas 11 à 10%)
-* refs à somme nulle, la séparation par un tiret se confond avec le moins négatif. mettre un point virgule qui est la norme.
-* sur la page portefeuille, votre part et sur la page infos.
