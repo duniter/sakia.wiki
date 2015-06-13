@@ -9,6 +9,9 @@ ne pas afficher à T mais T-1 - OK
 * moyenne des DU fausse (doit être 10 et pas 11 à 10%) - OK
 * refs à somme nulle, la séparation par un tiret se confond avec le moins négatif. mettre un point virgule qui est la norme. - OK
 
+__bugs FMM5__
+* builds windows ask for python dll, need to install python to work...
+
 __Later__
 
 * Preferences should have more elements and maybe tabs by categories.
@@ -28,6 +31,3 @@ __Later__
 
 __Architecture__
 * Implements cutecoin with the form of "dependances injections"
-
-__bugs FMM5__
-* builds windows ask for python dll, need to install python to work...
