@@ -18,4 +18,4 @@ Then run Ubuntu binary.
 
  http://forum.ucoin.io/t/tutorial-subscribe-to-the-testing-currency/143
 
-and enjoy free money !
+and enjoy free money!
