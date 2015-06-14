@@ -4,11 +4,7 @@ Installation of cutecoin from the binary releases...
 
  https://github.com/ucoin-io/cutecoin/releases
 
-**2.1 For Ubuntu and Debian, install dependencies**
-```bash
-sudo apt-get install python3-pyqt5.qtsvg
-```
-Download and install libsodium:
+**2.1 For Ubuntu and Debian, Download and install libsodium**
 * 64 bits : http://archive.ubuntu.com/ubuntu/pool/universe/libs/libsodium/libsodium13_1.0.1-1_amd64.deb
 * 32 bits : http://archive.ubuntu.com/ubuntu/pool/universe/libs/libsodium/libsodium13_1.0.1-1_i386.deb
 
