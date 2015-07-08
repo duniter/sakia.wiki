@@ -44,6 +44,7 @@ Apply to Cutecoin version 0.10+
     sudo pip3 install pylibscrypt
     sudo pip3 install libnacl
     sudo pip3 install requests --upgrade
+    sudo pip3 install quamash
 
 **4. Run python in root and import the libnacl lib to build it:**
 
