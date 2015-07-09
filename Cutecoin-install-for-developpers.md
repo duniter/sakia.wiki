@@ -3,8 +3,6 @@
     sudo dnf install libsodium qt5-qtsvg python3-qt5 qt5-qttools \
     qt5-qttools-devel python3-qt5-devel qtchooser
 
-    pip3 install notify2 quamash
-
 Then go step 3.
 
 ### Ubuntu 14.04+ install
@@ -40,11 +38,7 @@ Apply to Cutecoin version 0.10+
 
 **3. Install python packages:**
     
-    sudo pip3 install base58
-    sudo pip3 install pylibscrypt
-    sudo pip3 install libnacl
-    sudo pip3 install requests --upgrade
-    sudo pip3 install quamash
+    sudo pip3 install base58 pylibscrypt libnacl requests --upgrade quamash notify2
 
 **4. Run python in root and import the libnacl lib to build it:**
 
@@ -64,7 +58,7 @@ or from this link
 
     export PYTHONPATH=${PYTHONPATH}:/YOUR_CUTECOIN_INSTALL_PATH/src:/YOUR_CUTECOIN_INSTALL_PATH/lib
 
-Add this line to your ~/.bashrc to save it.
+Add this line into your `~/.bashrc` to save it.
 
 **7. Run Cutecoin ressources generator**
 
