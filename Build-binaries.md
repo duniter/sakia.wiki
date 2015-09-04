@@ -1,4 +1,4 @@
-**Install cx_freeze to build your own binaries**
+### Install cx_freeze to build your own binaries
 
 ##### Debian-likes
 Install python3 dependencies
@@ -19,7 +19,7 @@ Extract sources
     tar -zxcf cx_Freeze-4.3.3.tar.gz
     cd cx_Freeze-4.3.3
 
-Build and install cx_freeze…
+#### Build and install cx_freeze…
 
     sudo python3 setup.py build
     sudo python3 setup.py install
