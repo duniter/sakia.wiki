@@ -37,6 +37,7 @@ The installed command is `cxfreeze`
 
 ------
 
+#### Build CuteCoin binary
 In cutecoin folder:
 
     python3 setup.py build_exe
