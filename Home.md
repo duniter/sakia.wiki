@@ -8,7 +8,7 @@ You'll find here various informations about the first client for ucoin.
 
 [[Installation for developpers|Cutecoin-install-for-developpers]]
 
-[[Build Ubuntu binaries|Build-binaries]]
+[[Build binaries|Build-binaries]]
 
 [[Build libsodium Ubuntu packages|Create-libsodium-packages-on-Ubuntu]]
 
