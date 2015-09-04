@@ -1,5 +1,6 @@
 **Install cx_freeze to build your own binaries**
 
+### Debian-likes
 Install python3 dependencies
 
     sudo apt-get install python3-dev
@@ -11,9 +12,16 @@ Install cx_freeze source
 
     mkdir cx-freeze; cd cx-freeze; apt-get source cx-freeze
 
-Build and install...
+### Fedora and other ditros
+Get cx_Freeze sources from http://sourceforge.net/projects/cx-freeze/files/latest/download.
+Extract sources
+    cd ~/Download
+    tar -zxcf cx_Freeze-4.3.3.tar.gz
+    cd cx_Freeze-4.3.3
 
-    python3 setup.py build
+Build and install cx_freeze…
+
+    sudo python3 setup.py build
     sudo python3 setup.py install
 
 The installed command is `cxfreeze`
@@ -28,12 +36,12 @@ The installed command is `cxfreeze`
 
 ------
 
-In the cutecoin folder : 
+In cutecoin folder:
 
     python3 setup.py build_exe
     
 The binary executable command cutecoin should be in the `build` folder.
 
-Example : 
+Example:
 
     build/exe.linux-i686-3.4/cutecoin
