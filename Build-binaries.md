@@ -15,6 +15,7 @@ Install cx_freeze source
 ##### Fedora and other ditros
 Get cx_Freeze sources from http://sourceforge.net/projects/cx-freeze/files/latest/download.
 Extract sources
+
     cd ~/Download
     tar -zxcf cx_Freeze-4.3.3.tar.gz
     cd cx_Freeze-4.3.3
