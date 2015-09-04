@@ -1,6 +1,6 @@
 **Install cx_freeze to build your own binaries**
 
-### Debian-likes
+##### Debian-likes
 Install python3 dependencies
 
     sudo apt-get install python3-dev
@@ -12,7 +12,7 @@ Install cx_freeze source
 
     mkdir cx-freeze; cd cx-freeze; apt-get source cx-freeze
 
-### Fedora and other ditros
+##### Fedora and other ditros
 Get cx_Freeze sources from http://sourceforge.net/projects/cx-freeze/files/latest/download.
 Extract sources
     cd ~/Download
