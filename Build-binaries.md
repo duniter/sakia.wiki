@@ -13,8 +13,7 @@ Install cx_freeze source
     mkdir cx-freeze; cd cx-freeze; apt-get source cx-freeze
 
 ##### Fedora and other ditros
-[Download latest cx_freeze sources](http://sourceforge.net/projects/cx-freeze/files/latest/download).
-Extract sources
+[Download latest cx_freeze sources](http://sourceforge.net/projects/cx-freeze/files/latest/download). Extract tarball:
 
     cd ~/Download
     tar -zxcf cx_Freeze-4.3.3.tar.gz
