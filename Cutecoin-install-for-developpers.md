@@ -40,7 +40,8 @@ Apply to Cutecoin version 0.10+
 
 **3. Install python packages:**
     
-    sudo pip3 install --upgrade base58 pylibscrypt libnacl requests quamash notify2 pretenders 
+    sudo pip3 install --upgrade base58 pylibscrypt libnacl requests quamash notify2
+    sudo pip3 install git+https://github.com/Insoleet/pretenders.git@develop
 
 **4. Run python in root and import the libnacl lib to build it:**
 
