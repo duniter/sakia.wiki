@@ -1,5 +1,7 @@
 > This tutorial was originally written here: http://forum.ucoin.io/t/tutorial-subscribe-to-the-testing-currency/143
 
+Install Cutecoin following the instructions [there.](https://github.com/ucoin-io/cutecoin/wiki/Cutecoin-install)
+
 # Introduction
 
 This subject will be our first tutorial of uCoin dealing with Community integration, using the first graphical client **cutecoin**:
