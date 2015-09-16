@@ -1,7 +1,7 @@
 ### Windows install
 
  * Download and install [vcredist2013](https://www.microsoft.com/fr-fr/download/details.aspx?id=40784)
- * Download and install [Anaconda](http://continuum.io/downloads).
+ * Download and install [Miniconda](http://conda.pydata.org/miniconda.html).
  * Open Conda console then : `conda update --yes conda`
  * Restart Conda console then : 
 
