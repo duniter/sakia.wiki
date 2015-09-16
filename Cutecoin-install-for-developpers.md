@@ -18,7 +18,7 @@ pip install base58
  * To run cutecoin, you have to export the following variable in your conda console : 
 
 ```
-SET QT_QPA_PLATFORM_PLUGIN_PATH=%SCRIPTS%\\plugins"
+SET QT_QPA_PLATFORM_PLUGIN_PATH=%SCRIPTS%\\plugins
 SET PYTHONPATH=[Path to cutecoin dir]\\src;[Path to cutecoin dir]\\lib;%PYTHONPATH%
 ```
 
