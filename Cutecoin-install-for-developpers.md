@@ -12,8 +12,9 @@ conda create -n cutecoin-env python=3.4 cx_freeze pyqt5 libsodium=1.0.3
 activate cutecoin-env
 pip install pylibscrypt
 pip install libnacl
-pip install requests
 pip install base58
+pip install quamash
+pip install aiohttp
 ```
  * To run cutecoin, you have to export the following variable in your conda console : 
 
