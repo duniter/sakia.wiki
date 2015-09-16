@@ -1,3 +1,28 @@
+### Windows install
+
+ * Download and install [vcredist2013](https://www.microsoft.com/fr-fr/download/details.aspx?id=40784)
+ * Download and install [Anaconda](http://continuum.io/downloads).
+ * Open Conda console then : `conda update --yes conda`
+ * Restart Conda console then : 
+
+```
+conda --add channels inso/channel/cutecoin
+conda config --add channels pyzo
+conda create -n cutecoin-env python=3.4 cx_freeze pyqt5 libsodium=1.0.3
+activate cutecoin-env
+pip install pylibscrypt
+pip install libnacl
+pip install requests
+pip install base58
+```
+ * To run cutecoin, you have to export the following variable in your conda console : 
+
+```
+SET QT_QPA_PLATFORM_PLUGIN_PATH=%SCRIPTS%\\plugins"
+SET PYTHONPATH=[Path to cutecoin dir]\\src;[Path to cutecoin dir]\\lib;%PYTHONPATH%
+```
+
+
 ### Fedora 22+ install
 
     sudo dnf install libsodium qt5-qtsvg python3-qt5 qt5-qttools \
