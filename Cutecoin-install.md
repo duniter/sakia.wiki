@@ -13,7 +13,7 @@ Install dependencies:
 ```bash
 sudo apt-get install libqt5widgets5 libqt5svg5 libqt5network5
 ```
-#### 2.2 For Fedora, install dependencies
+##### 2.2 For Fedora, install dependencies
 ```bash
 sudo dnf install libsodium qt5-qtsvg
 ```
