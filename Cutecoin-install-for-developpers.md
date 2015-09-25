@@ -90,10 +90,11 @@ cd cutecoin && git checkout dev
 ```
 
 ##### 7. Configure your PYTHONPATH environment variable
+```bash
+export PYTHONPATH=${PYTHONPATH}:/YOUR_CUTECOIN_INSTALL_PATH/src:/YOUR_CUTECOIN_INSTALL_PATH/lib
+```
 
-    export PYTHONPATH=${PYTHONPATH}:/YOUR_CUTECOIN_INSTALL_PATH/src:/YOUR_CUTECOIN_INSTALL_PATH/lib
-
-Add this line into your `~/.bashrc` to save it.
+Add this line within your Shell config file to save it. For Bash user: `~/.bashrc`.
 
 ##### 8. Run Cutecoin ressources generator
 
