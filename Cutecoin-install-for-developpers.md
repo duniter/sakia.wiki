@@ -109,4 +109,4 @@ Add this line within your Shell config file to save it. For Bash user: `~/.bashr
     python3 src/cutecoin/main.py
 
 #### Tips
-You could find cache repositories on Unix at `~/.conf/cutecoin` and on Windows at `APP?`.
+You could find cache repositories on Unix at `~/.conf/cutecoin` and on Windows at `%APPDATA%\cutecoin`.
