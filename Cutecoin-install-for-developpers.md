@@ -101,3 +101,6 @@ Add this line into your `~/.bashrc` to save it.
 **9. Run Cutecoin**
 
     python3 src/cutecoin/main.py
+
+#### Tips
+You could find cache repositories on Unix at `~/.conf/cutecoin` and on Windows at `APP?`.
