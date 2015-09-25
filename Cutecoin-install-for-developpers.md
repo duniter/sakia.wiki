@@ -84,21 +84,26 @@ or from this link
 
     https://github.com/ucoin-io/cutecoin/archive/master.zip
 
-##### 6. Configure your PYTHONPATH environment variable
+##### 6. Go to dev branch
+```bash
+cd cutecoin && git checkout dev
+```
+
+##### 7. Configure your PYTHONPATH environment variable
 
     export PYTHONPATH=${PYTHONPATH}:/YOUR_CUTECOIN_INSTALL_PATH/src:/YOUR_CUTECOIN_INSTALL_PATH/lib
 
 Add this line into your `~/.bashrc` to save it.
 
-##### 7. Run Cutecoin ressources generator
+##### 8. Run Cutecoin ressources generator
 
     python3 gen_resources.py 
 
-##### 8. Run Cutecoin translations generator
+##### 9. Run Cutecoin translations generator
 
     python3 gen_translations.py
 
-##### 9. Run Cutecoin
+##### 10. Run Cutecoin
 
     python3 src/cutecoin/main.py
 
