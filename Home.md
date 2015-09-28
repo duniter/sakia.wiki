@@ -3,8 +3,8 @@ Welcome to the cutecoin wiki!
 You'll find here various informations about the first client for ucoin.
 
 ### Installation & Use
-[[Installation for users|Cutecoin-install]]
-[[Getting started tutorial|Cutecoin-getting-started-tutorial]]
+[[Installation for users|users:Cutecoin-install]]
+[[Getting started tutorial|users:Cutecoin-getting-started-tutorial]]
 
 ### Development
 
