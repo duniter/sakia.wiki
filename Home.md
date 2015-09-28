@@ -14,6 +14,5 @@ You'll find here various informations about the first client for ucoin.
 
 ### Talks
  - [[Ideas & Work in progress|Cutecoin-ideas]]
- - [[Cold Wallets|Cold-Wallets]]
+ - [[Vapor Wallets|Vapor-Wallets]]
  - [[Transaction messages|Transactions-Messages]]
- - [[Clients Standardization|Clients-Standardization]]
