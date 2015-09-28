@@ -3,8 +3,8 @@ Welcome to the cutecoin wiki!
 You'll find here various informations about the first client for ucoin.
 
 ### Installation & Use
- - [[Installation for users|users:Cutecoin-install]]
- - [[Getting started tutorial|users:Cutecoin-getting-started-tutorial]]
+ - [[Installation for users|Cutecoin-install]]
+ - [[Getting started tutorial|Cutecoin-getting-started-tutorial]]
 
 ### Development
 
@@ -15,5 +15,5 @@ You'll find here various informations about the first client for ucoin.
 ### Talks
  - [[Ideas & Work in progress|Cutecoin-ideas]]
  - [[Cold Wallets|Cold-Wallets]]
- - [[Transaction messages|TX-Messages]]
+ - [[Transaction messages|Transactions-Messages]]
  - [[Clients Standardization|Clients-Standardization]]
