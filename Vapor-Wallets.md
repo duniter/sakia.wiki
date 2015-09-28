@@ -4,7 +4,7 @@
 @Inso : Following this forum [[post|http://forum.ucoin.io/t/creation-dune-crypto-monnaie-locale-a-montpellier-dans-le-34/473/16?u=inso]] I think this is a must have feature. We need to decide of a Vapor Wallet format and a behaviour of these wallets.
 
 ## Proposal 
-### Functionnal description
+### Functional description
 
  - Vapor Wallets are made of a randomized salt + a user-set password
  - Vapor Wallets contain just needed money so that a pre-defined transaction amount could be realized by a user offline.
