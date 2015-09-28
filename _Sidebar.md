@@ -1,10 +1,14 @@
-Users
-* [Installation for users](https://github.com/ucoin-io/cutecoin/wiki/Cutecoin-install)
-* [Getting started tutorial](https://github.com/ucoin-io/cutecoin/wiki/Cutecoin-getting-started-tutorial)
+### Installation & Use
+ - [[Installation for users|Cutecoin-install]]
+ - [[Getting started tutorial|Cutecoin-getting-started-tutorial]]
 
-Development
-* [Installation for developpers](https://github.com/ucoin-io/cutecoin/wiki/Cutecoin-install-for-developpers)
-* [Build binaries](https://github.com/ucoin-io/cutecoin/wiki/Build-binaries)
+### Development
 
-Talks
-* [Ideas & Work in progress](https://github.com/ucoin-io/cutecoin/wiki/Cutecoin-ideas)
+ - [[Installation for developpers|Cutecoin-install-for-developpers]]
+ - [[Build binaries|Build-binaries]]
+ - [[Build libsodium Ubuntu packages|Create-libsodium-packages-on-Ubuntu]]
+
+### Talks
+ - [[Ideas & Work in progress|Cutecoin-ideas]]
+ - [[Vapor Wallets|Vapor-Wallets]]
+ - [[Transaction messages|Transactions-Messages]]
