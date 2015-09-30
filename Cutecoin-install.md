@@ -5,6 +5,9 @@ Installation of cutecoin from the binary releases...
  https://github.com/ucoin-io/cutecoin/releases
 
 #### 2. Install dependencies
+##### 2.1 For Windows
+ * Download and install [vcredist2013](https://www.microsoft.com/fr-fr/download/details.aspx?id=40784)
+
 ##### 2.1 For Ubuntu and Debian, download and install libsodium
 * [64 bits](http://archive.ubuntu.com/ubuntu/pool/universe/libs/libsodium/libsodium13_1.0.1-1_amd64.deb)
 * [32 bits](http://archive.ubuntu.com/ubuntu/pool/universe/libs/libsodium/libsodium13_1.0.1-1_i386.deb)
