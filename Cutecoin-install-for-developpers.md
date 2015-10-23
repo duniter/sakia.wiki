@@ -71,6 +71,11 @@ Apply to Cutecoin version 0.10+
     sudo pip3 install --upgrade base58 pylibscrypt libnacl requests quamash notify2 aiohttp
     sudo pip3 install git+https://github.com/Insoleet/pretenders.git@develop
 
+Pour la version 0.11 :
+
+    sudo pip3 install git+https://github.com/ucoin-io/ucoin-python-api.git
+
+
 ##### 4. Run python in root and import the libnacl lib to build it:
 
     sudo python3
