@@ -97,10 +97,11 @@ export PYTHONPATH=${PYTHONPATH}:/YOUR_CUTECOIN_INSTALL_PATH/src:/YOUR_CUTECOIN_I
 ```
 
 To build cutecoin, go in cutecoin directory then : 
-
+```
    pyenv activate cutecoin
    pip install --upgrade base58 pylibscrypt libnacl requests quamash notify2 aiohttp pretenders
    pip install git+https://github.com/ucoin-io/ucoin-python-api.git
+```
 
 ##### Run Cutecoin ressources generator
 
