@@ -53,7 +53,7 @@ SET PYTHONPATH=[Path to cutecoin dir]\\src;[Path to cutecoin dir]\\lib;%PYTHONPA
 
 Restart your shell then prepare your virtualenv : 
 
-For Linux : `PYTHON_CONFIGURE_OPTS="--enable-shared" pyenv install 3.4.3`
+For Linux : `PYTHON_CONFIGURE_OPTS="--enable-shared" pyenv install 3.4.3`  
 For MacOS : `env PYTHON_CONFIGURE_OPTS="--enable-framework" pyenv install 3.4.3`
 
     pyenv shell 3.4.3
