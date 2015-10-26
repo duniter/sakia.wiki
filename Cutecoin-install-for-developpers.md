@@ -67,6 +67,7 @@ To download and extract sip 4.17 :
     pyenv activate cutecoin
     python configure.py
     make && make install
+    pyenv rehash
 
 To download and extract PyQt 5.5.1 : 
 
@@ -79,6 +80,7 @@ To download and extract PyQt 5.5.1 :
 Check in the output that no error is present about PyQt5.QtSvg, PyQt5.QtWidget, PyQt5.QtGui and PyQt5.QtCore builds, then : 
 
     make && make install
+    pyenv rehash
 
 #### Build CuteCoin : 
 
@@ -101,6 +103,7 @@ To build cutecoin, go in cutecoin directory then :
    pyenv activate cutecoin
    pip install --upgrade base58 pylibscrypt libnacl requests quamash notify2 aiohttp pretenders
    pip install git+https://github.com/ucoin-io/ucoin-python-api.git
+   pyenv rehash
 ```
 
 ##### Run Cutecoin ressources generator
