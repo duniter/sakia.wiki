@@ -72,8 +72,8 @@ To download and extract sip 4.17 :
 To download and extract PyQt 5.5.1 : 
 
     wget http://sourceforge.net/projects/pyqt/files/PyQt5/PyQt-5.5.1/PyQt-gpl-5.5.1.tar.gz
-    tar xzf PyQt-5.5.1.tar.gz
-    cd PyQt-5.5.1/
+    tar xzf PyQt-gpl-5.5.1.tar.gz
+    cd PyQt-gpl-5.5.1/
     pyenv activate cutecoin
     python configure.py --verbose
 
