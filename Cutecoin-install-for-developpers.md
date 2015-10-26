@@ -25,36 +25,17 @@ SET QT_QPA_PLATFORM_PLUGIN_PATH[Path to miniconda]\\envs\\cutecoin-env\\Scripts\
 SET PYTHONPATH=[Path to cutecoin dir]\\src;[Path to cutecoin dir]\\lib;%PYTHONPATH%
 ```
 
-
-### Fedora 22+ install
-
+### Pyenv install
+#### System dependencies
+##### Fedora 22
     sudo dnf install libsodium qt5-qtsvg python3-qt5 qt5-qttools \
     qt5-qttools-devel python3-qt5-devel qtchooser
 
     sudo ln -s /usr/bin/lrelease-qt5 /usr/bin/lrelease
 
-Then go step 3.
+##### Ubuntu 14.04+ install
 
-### Ubuntu 14.04+ install
-
-Apply to Cutecoin version 0.10+
- 
- - You need python3 installed
- - Use pip3 not pip
-
-##### 1. Install python3 dependencies
-
-    sudo apt-get install python3-pyqt5 python3-pyqt5.qtsvg \
-    pyqt5-dev-tools qttools5-dev-tools python3-notify2
-
-    # only if pip3 is already installed…
-    sudo apt-get remove python3-pip 
-
-    # get latest version of pip3 to work with latest version of requests...
-    wget https://raw.github.com/pypa/pip/master/contrib/get-pip.py
-    sudo python3 get-pip.py
-
-##### 2. Download and install pre-build Debian packages of libsodium for Ubuntu
+    sudo apt-get install qttools5-dev-tools
 
 64 bits:
 
@@ -66,53 +47,72 @@ Apply to Cutecoin version 0.10+
      wget http://archive.ubuntu.com/ubuntu/pool/universe/libs/libsodium/libsodium13_1.0.1-1_i386.deb
      sudo dpkg -i libsodium13_1.0.1-1_i386.deb
 
-##### 3. Install python packages:
+#### Install pyenv in your home : 
     
-    sudo pip3 install --upgrade base58 pylibscrypt libnacl requests quamash notify2 aiohttp
-    sudo pip3 install git+https://github.com/Insoleet/pretenders.git@develop
+    curl -L https://raw.githubusercontent.com/yyuu/pyenv-installer/master/bin/pyenv-installer | bash
 
-Pour la version 0.11 :
+Restart your shell then prepare your virtualenv : 
 
-    sudo pip3 install git+https://github.com/ucoin-io/ucoin-python-api.git
+    pyenv install 3.4.3
+    pyenv shell 3.4.3
+    pyenv virtualenv cutecoin
 
+#### Prepare pyqt dependencies : 
 
-##### 4. Run python in root and import the libnacl lib to build it:
+To download and extract sip 4.17 : 
 
-    sudo python3
+    wget http://sourceforge.net/projects/pyqt/files/sip/sip-4.17/sip-4.17.tar.gz
+    tar xzf sip-4.17.tar.gz
+    cd sip-4.17/
+    pyenv activate cutecoin
+    python configure.py
+    make && make install
 
-    >> from libnacl.sign import Signer
+To download and extract PyQt 5.5.1 : 
 
-##### 5. Download CuteCoin
+    wget http://sourceforge.net/projects/pyqt/files/PyQt5/PyQt-5.5.1/PyQt-gpl-5.5.1.tar.gz
+    tar xzf sip-4.17.tar.gz
+    cd PyQt-5.5.1/
+    pyenv activate cutecoin
+    python configure.py --verbose
+
+Check in the output that no error is present about PyQt5.QtSvg, PyQt5.QtWidget, PyQt5.QtGui and PyQt5.QtCore builds, then : 
+
+    make && make install
+
+#### Build CuteCoin : 
+
+##### Download CuteCoin
 
     git clone https://github.com/ucoin-io/cutecoin
 
-or from this link
-
-    https://github.com/ucoin-io/cutecoin/archive/master.zip
-
-##### 6. Go to dev branch
+##### Go to dev branch
 ```bash
 cd cutecoin && git checkout dev
 ```
 
-##### 7. Configure your PYTHONPATH environment variable
+##### Configure your PYTHONPATH environment variable
 ```bash
 export PYTHONPATH=${PYTHONPATH}:/YOUR_CUTECOIN_INSTALL_PATH/src:/YOUR_CUTECOIN_INSTALL_PATH/lib
 ```
 
-Add this line within your Shell config file to save it. For Bash user: `~/.bashrc`.
+To build cutecoin, go in cutecoin directory then : 
 
-##### 8. Run Cutecoin ressources generator
+   pyenv activate cutecoin
+   pip install --upgrade base58 pylibscrypt libnacl requests quamash notify2 aiohttp pretenders
+   pip install git+https://github.com/ucoin-io/ucoin-python-api.git
 
-    python3 gen_resources.py 
+##### Run Cutecoin ressources generator
 
-##### 9. Run Cutecoin translations generator
+    python gen_resources.py 
 
-    python3 gen_translations.py
+##### Run Cutecoin translations generator
 
-##### 10. Run Cutecoin
+    python gen_translations.py
 
-    python3 src/cutecoin/main.py
+##### Run Cutecoin
+
+    python src/cutecoin/main.py
 
 #### Tips
 You could find cache repositories on Unix at `~/.conf/cutecoin` and on Windows at `%APPDATA%\cutecoin`.
