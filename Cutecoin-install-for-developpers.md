@@ -75,7 +75,10 @@ To download and extract PyQt 5.5.1 :
     tar xzf PyQt-gpl-5.5.1.tar.gz
     cd PyQt-gpl-5.5.1/
     pyenv activate cutecoin
-    python configure.py --verbose
+
+For Ubuntu : `python configure.py --qmake "/usr/lib/x86_64-linux-gnu/qt5/bin/qmake" --verbose`
+For Fedora : `python configure.py --qmake "/usr/bin/qt5-qmake" --verbose`
+Else : `python configure.py --verbose`
 
 Check in the output that no error is present about PyQt5.QtSvg, PyQt5.QtWidget, PyQt5.QtGui and PyQt5.QtCore builds, then : 
 
