@@ -103,7 +103,7 @@ cd cutecoin && git checkout dev
 export PYTHONPATH=${PYTHONPATH}:/YOUR_CUTECOIN_INSTALL_PATH/src:/YOUR_CUTECOIN_INSTALL_PATH/lib
 ```
 
-To build cutecoin, go in cutecoin directory then : 
+To build cutecoin dependencies, go in cutecoin directory then : 
 ```
    pyenv activate cutecoin
    pip install -U git+https://github.com/posborne/dbus-python.git
