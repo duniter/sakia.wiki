@@ -35,7 +35,7 @@ SET PYTHONPATH=[Path to cutecoin dir]\\src;[Path to cutecoin dir]\\lib;%PYTHONPA
 
 ##### Ubuntu 14.04+ install
 
-    sudo apt-get install qttools5-dev-tools
+    sudo apt-get install qttools5-dev-tools libdbus-1-dev libdbus-glib-1-dev autoconf automake libtool
 
 64 bits:
 
@@ -106,7 +106,8 @@ export PYTHONPATH=${PYTHONPATH}:/YOUR_CUTECOIN_INSTALL_PATH/src:/YOUR_CUTECOIN_I
 To build cutecoin, go in cutecoin directory then : 
 ```
    pyenv activate cutecoin
-   pip install --upgrade base58 pylibscrypt libnacl requests quamash notify2 aiohttp pretenders
+   pip install -U git+https://github.com/posborne/dbus-python.git
+   pip install --upgrade base58 pylibscrypt libnacl requests quamash notify2 aiohttp pretenders cx_Freeze
    pip install git+https://github.com/ucoin-io/ucoin-python-api.git
    pyenv rehash
 ```
@@ -122,6 +123,12 @@ To build cutecoin, go in cutecoin directory then :
 ##### Run Cutecoin
 
     python src/cutecoin/main.py
+
+##### Build Cutecoin
+
+    python setup.py build
+
+
 
 #### Tips
 You could find cache repositories on Unix at `~/.conf/cutecoin` and on Windows at `%APPDATA%\cutecoin`.
