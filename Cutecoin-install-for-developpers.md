@@ -54,8 +54,10 @@ sudo dnf copr enable nili/pyenv
 sudo dnf install pyenv
 ```
 
-* On Others    
-    curl -L https://raw.githubusercontent.com/yyuu/pyenv-installer/master/bin/pyenv-installer | bash
+* On Others
+```bash
+curl -L https://raw.githubusercontent.com/yyuu/pyenv-installer/master/bin/pyenv-installer | bash
+```
 
 Restart your shell then prepare your virtualenv: 
 
