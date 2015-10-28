@@ -47,21 +47,21 @@ SET PYTHONPATH=[Path to cutecoin dir]\\src;[Path to cutecoin dir]\\lib;%PYTHONPA
      wget http://archive.ubuntu.com/ubuntu/pool/universe/libs/libsodium/libsodium13_1.0.1-1_i386.deb
      sudo dpkg -i libsodium13_1.0.1-1_i386.deb
 
-#### Install pyenv in your home : 
+#### Install pyenv on your home:
     
     curl -L https://raw.githubusercontent.com/yyuu/pyenv-installer/master/bin/pyenv-installer | bash
 
-Restart your shell then prepare your virtualenv : 
+Restart your shell then prepare your virtualenv: 
 
-For Linux : `PYTHON_CONFIGURE_OPTS="--enable-shared" pyenv install 3.4.3`  
-For MacOS : `env PYTHON_CONFIGURE_OPTS="--enable-framework" pyenv install 3.4.3`
+On GNU/Linux: `PYTHON_CONFIGURE_OPTS="--enable-shared" pyenv install 3.4.3`  
+On MacOS: `env PYTHON_CONFIGURE_OPTS="--enable-framework" pyenv install 3.4.3`
 
     pyenv shell 3.4.3
     pyenv virtualenv cutecoin
 
-#### Prepare pyqt dependencies : 
+#### Prepare pyqt dependencies: 
 
-To download and extract sip 4.17 : 
+To download and extract sip 4.17: 
 
     wget http://sourceforge.net/projects/pyqt/files/sip/sip-4.17/sip-4.17.tar.gz
     tar xzf sip-4.17.tar.gz
@@ -71,23 +71,23 @@ To download and extract sip 4.17 :
     make && make install
     pyenv rehash
 
-To download and extract PyQt 5.5.1 : 
+To download and extract PyQt 5.5.1: 
 
     wget http://sourceforge.net/projects/pyqt/files/PyQt5/PyQt-5.5.1/PyQt-gpl-5.5.1.tar.gz
     tar xzf PyQt-gpl-5.5.1.tar.gz
     cd PyQt-gpl-5.5.1/
     pyenv activate cutecoin
 
-For Ubuntu : `python configure.py --qmake "/usr/lib/x86_64-linux-gnu/qt5/bin/qmake" --verbose`  
-For Fedora : `python configure.py --qmake "/usr/bin/qt5-qmake" --verbose`  
-Else : `python configure.py --verbose`
+On Ubuntu: `python configure.py --qmake "/usr/lib/x86_64-linux-gnu/qt5/bin/qmake" --verbose`  
+On Fedora: `python configure.py --qmake "/usr/bin/qt5-qmake" --verbose`  
+Else: `python configure.py --verbose`
 
-Check in the output that no error is present about PyQt5.QtSvg, PyQt5.QtWidget, PyQt5.QtGui and PyQt5.QtCore builds, then : 
+Check in the output that no error is present about PyQt5.QtSvg, PyQt5.QtWidget, PyQt5.QtGui and PyQt5.QtCore builds, then: 
 
     make && make install
     pyenv rehash
 
-#### Build CuteCoin : 
+#### Build CuteCoin: 
 
 ##### Download CuteCoin
 
