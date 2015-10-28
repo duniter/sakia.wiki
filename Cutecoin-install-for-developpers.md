@@ -127,6 +127,7 @@ To build cutecoin, go in cutecoin directory then :
 ##### Build Cutecoin
 
     python setup.py build
+    cp ~/.pyenv/versions/3.4.3/lib/libpython3.4m.so.1.0 ./build/exe.linux-x86_64-3.4/
 
 
 
