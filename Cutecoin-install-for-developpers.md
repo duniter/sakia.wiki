@@ -49,8 +49,11 @@ SET PYTHONPATH=[Path to cutecoin dir]\\src;[Path to cutecoin dir]\\lib;%PYTHONPA
 
 #### Install pyenv on your home:
 * On Fedora
-    sudo dnf copr enable nili/pyenv
-    sudo dnf install pyenv
+```bash
+sudo dnf copr enable nili/pyenv
+sudo dnf install pyenv
+```
+
 * On Others    
     curl -L https://raw.githubusercontent.com/yyuu/pyenv-installer/master/bin/pyenv-installer | bash
 
