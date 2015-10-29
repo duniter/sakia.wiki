@@ -51,6 +51,10 @@ SET PYTHONPATH=[Path to cutecoin dir]\\src;[Path to cutecoin dir]\\lib;%PYTHONPA
 ```bash
 curl -L https://raw.githubusercontent.com/yyuu/pyenv-installer/master/bin/pyenv-installer | bash
 ```
+* On Fedora
+```bash
+sudo dnf install openssl-devel zfstream-devel readline-devel
+```
 
 Restart your shell then prepare your virtualenv: 
 
