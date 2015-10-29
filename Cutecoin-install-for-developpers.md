@@ -48,13 +48,6 @@ SET PYTHONPATH=[Path to cutecoin dir]\\src;[Path to cutecoin dir]\\lib;%PYTHONPA
      sudo dpkg -i libsodium13_1.0.1-1_i386.deb
 
 #### Install pyenv on your home:
-* On Fedora
-```bash
-sudo dnf copr enable nili/pyenv
-sudo dnf install pyenv
-```
-
-* On Others
 ```bash
 curl -L https://raw.githubusercontent.com/yyuu/pyenv-installer/master/bin/pyenv-installer | bash
 ```
