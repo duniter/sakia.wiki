@@ -35,7 +35,7 @@ SET PYTHONPATH=[Path to cutecoin dir]\\src;[Path to cutecoin dir]\\lib;%PYTHONPA
 
 ##### Ubuntu 14.04+ install
 
-    sudo apt-get install curl qtbase5-dev qttools5-dev-tools libqt5svg5-dev libdbus-1-dev libdbus-glib-1-dev autoconf automake libtool
+    sudo apt-get install curl qt5-qmake qtbase5-dev qttools5-dev-tools libqt5svg5-dev libdbus-1-dev libdbus-glib-1-dev autoconf automake libtool
 
 64 bits:
 
