@@ -8,7 +8,7 @@
 ```
 conda config --add channels inso/channel/cutecoin
 conda config --add channels pyzo
-conda create -n cutecoin-env python=3.4 cx_freeze pyqt5 libsodium=1.0.3 git_windows
+conda create -n cutecoin-env python=3.4 cx_freeze pyqt5 libsodium=1.0.3
 activate cutecoin-env
 pip install pylibscrypt
 pip install libnacl
