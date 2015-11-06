@@ -53,7 +53,7 @@ curl -L https://raw.githubusercontent.com/yyuu/pyenv-installer/master/bin/pyenv-
 ```
 * On Fedora
 ```bash
-sudo dnf install openssl-devel zfstream-devel readline-devel sqlite-devel
+sudo dnf install openssl-devel zfstream-devel readline-devel sqlite-devel gcc-c++
 ```
 
 Restart your shell then prepare your virtualenv: 
