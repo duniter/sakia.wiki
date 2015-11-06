@@ -22,7 +22,7 @@ pip install pretenders
 
 ```
 SET QT_QPA_PLATFORM_PLUGIN_PATH[Path to miniconda]\\envs\\cutecoin-env\\Scripts\\plugins
-SET PYTHONPATH=[Path to cutecoin dir]\\src;[Path to cutecoin dir]\\lib;%PYTHONPATH%
+SET PYTHONPATH=[Path to cutecoin dir]\\src;%PYTHONPATH%
 ```
 
 ### Pyenv install
