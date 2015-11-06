@@ -13,9 +13,9 @@ activate cutecoin-env
 pip install pylibscrypt
 pip install libnacl
 pip install base58
+pip install aiohttp
 pip install git+https://github.com/Insoleet/quamash.git@sockets_only
 pip install git+https://github.com/ucoin-io/ucoin-python-api.git
-pip install aiohttp
 pip install pretenders
 ```
  * To run cutecoin, you have to export the following variable in your conda console : 
