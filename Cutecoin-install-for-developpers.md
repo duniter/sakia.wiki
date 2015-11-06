@@ -61,16 +61,16 @@ Restart your shell then prepare your virtualenv:
 On GNU/Linux: `PYTHON_CONFIGURE_OPTS="--enable-shared" pyenv install 3.4.3`  
 On MacOS: `env PYTHON_CONFIGURE_OPTS="--enable-framework" pyenv install 3.4.3`
 
-Add in `~/.bash_profile`:
+Add in `~/.bash_profile`, in `~/.bashrc` on Fedora:
 ```bash
 export PATH="$HOME/.pyenv/bin:$PATH"
 eval "$(pyenv virtualenv-init -)"
 eval "$(pyenv init -)"
 export PYENV_ROOT="$HOME/.pyenv"
 ```
+Restart your terminal.
 Run:
 ```bash
-eval "$(pyenv init -)"
 pyenv shell 3.4.3
 pyenv virtualenv cutecoin
 ```
