@@ -69,9 +69,11 @@ eval "$(pyenv init -)"
 export PYENV_ROOT="$HOME/.pyenv"
 ```
 Run:
-    eval "$(pyenv init -)"
-    pyenv shell 3.4.3
-    pyenv virtualenv cutecoin
+```bash
+eval "$(pyenv init -)"
+pyenv shell 3.4.3
+pyenv virtualenv cutecoin
+```
 
 #### Prepare pyqt dependencies: 
 
