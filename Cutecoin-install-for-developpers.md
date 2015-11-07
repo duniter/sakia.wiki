@@ -95,7 +95,9 @@ To download and extract PyQt 5.5.1:
     pyenv activate cutecoin
 
 On Ubuntu 64bits: `python configure.py --qmake "/usr/lib/x86_64-linux-gnu/qt5/bin/qmake" --verbose`
+
 On Ubuntu 32bits: `python configure.py --qmake "/usr/lib/i386-linux-gnu/qt5/bin/qmake" --verbose`
+
 On Fedora: `python configure.py --qmake "/usr/bin/qt5-qmake" --verbose`  
 Else: `python configure.py --verbose`
 
