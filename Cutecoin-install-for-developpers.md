@@ -27,9 +27,9 @@ SET PYTHONPATH=[Path to cutecoin dir]\\src;%PYTHONPATH%
 
 ### Pyenv install
 #### System dependencies
-##### Fedora 22
+##### Fedora
     sudo dnf install libsodium qt5-qtsvg python3-qt5 qt5-qttools \
-    qt5-qttools-devel python3-qt5-devel qtchooser
+    qt5-qttools-devel python3-qt5-devel qtchooser python3-jsonschema
 
     sudo ln -s /usr/bin/lrelease-qt5 /usr/bin/lrelease
 
