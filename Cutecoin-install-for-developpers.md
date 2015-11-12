@@ -126,7 +126,7 @@ To build cutecoin dependencies, go in cutecoin directory then :
 ```
    pyenv activate cutecoin
    pip install -U git+https://github.com/posborne/dbus-python.git
-   pip install --upgrade base58 pylibscrypt libnacl requests quamash notify2 aiohttp pretenders cx_Freeze
+   pip install --upgrade base58 pylibscrypt libnacl requests quamash notify2 aiohttp pretenders cx_Freeze jsonschema
    pip install git+https://github.com/ucoin-io/ucoin-python-api.git
    pyenv rehash
 ```
