@@ -27,6 +27,13 @@ SET QT_QPA_PLATFORM_PLUGIN_PATH[Path to miniconda]\\envs\\cutecoin-env\\Scripts\
 SET PYTHONPATH=[Path to cutecoin dir]\\src;%PYTHONPATH%
 ```
 
+ * Then : 
+```
+    python gen_resources.py 
+    python gen_translations.py
+    python src/cutecoin/main.py
+```
+
 ### Pyenv install
 #### System dependencies
 ##### Fedora
