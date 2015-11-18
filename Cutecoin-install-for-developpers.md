@@ -38,8 +38,7 @@ SET PYTHONPATH=[Path to cutecoin dir]\\src;%PYTHONPATH%
 #### System dependencies
 ##### Fedora
     sudo dnf install libsodium qt5-qtsvg python3-qt5 qt5-qttools \
-    qt5-qttools-devel python3-qt5-devel qtchooser python3-jsonschema \
-    qt5-qtbase-devel
+    qt5-qttools-devel python3-qt5-devel qtchooser python3-jsonschema
 
     sudo ln -s /usr/bin/lrelease-qt5 /usr/bin/lrelease
 
@@ -63,7 +62,8 @@ curl -L https://raw.githubusercontent.com/yyuu/pyenv-installer/master/bin/pyenv-
 ```
 * On Fedora
 ```bash
-sudo dnf install openssl-devel zfstream-devel readline-devel sqlite-devel gcc-c++
+sudo dnf install openssl-devel zfstream-devel readline-devel sqlite-devel gcc-c++ \
+qt5-qtbase-devel qt5-qtsvg-devel
 ```
 
 Restart your shell then prepare your virtualenv: 
