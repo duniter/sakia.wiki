@@ -38,7 +38,8 @@ SET PYTHONPATH=[Path to cutecoin dir]\\src;%PYTHONPATH%
 #### System dependencies
 ##### Fedora
     sudo dnf install libsodium qt5-qtsvg python3-qt5 qt5-qttools \
-    qt5-qttools-devel python3-qt5-devel qtchooser python3-jsonschema
+    qt5-qttools-devel python3-qt5-devel qtchooser python3-jsonschema \
+    qt5-qtbase-devel
 
     sudo ln -s /usr/bin/lrelease-qt5 /usr/bin/lrelease
 
@@ -107,7 +108,7 @@ On Ubuntu 64bits: `python configure.py --qmake "/usr/lib/x86_64-linux-gnu/qt5/bi
 
 On Ubuntu 32bits: `python configure.py --qmake "/usr/lib/i386-linux-gnu/qt5/bin/qmake" --verbose`
 
-On Fedora: `python configure.py --qmake "/usr/bin/qt5-qmake" --verbose`  
+On Fedora: `python configure.py --qmake "/usr/bin/qmake-qt5" --verbose`  
 Else: `python configure.py --verbose`
 
 Check in the output that no error is present about PyQt5.QtSvg, PyQt5.QtWidget, PyQt5.QtGui and PyQt5.QtCore builds, then: 
