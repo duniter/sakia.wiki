@@ -22,6 +22,9 @@ sudo dnf install libsodium qt5-qtsvg
 ```
 Then run Ubuntu binary.
 
+##### 2.4 Arch
+Install [cutecoin-git](https://aur.archlinux.org/packages/cutecoin-git/) from AUR repository.
+
 #### 3. Follow this tutorial
 
  http://forum.ucoin.io/t/tutorial-subscribe-to-the-testing-currency/143
