@@ -9,7 +9,6 @@ You'll find here various informations about the first client for ucoin.
 ### Development
 
  - [[Installation for developpers|Sakia-install-for-developpers]]
- - [[Build binaries|Build-binaries]]
  - [[Build libsodium Ubuntu packages|Create-libsodium-packages-on-Ubuntu]]
 
 ### Talks
