@@ -120,7 +120,7 @@ Check in the output that no error is present about PyQt5.QtSvg, PyQt5.QtWidget, 
 
 ##### Download Sakia
 
-    git clone https://github.com/ucoin-io/cutecoin
+    git clone https://github.com/ucoin-io/sakia
 
 ##### Go to dev branch
 ```bash
