@@ -1,8 +1,8 @@
-Installation of cutecoin from the binary releases...
+Installation of sakia from the binary releases...
 
 #### 1. Download the latest release for your platform
 
- https://github.com/ucoin-io/cutecoin/releases
+ https://github.com/ucoin-io/sakia/releases
 
 #### 2. Install dependencies
 ##### 2.1 For Windows
@@ -23,7 +23,7 @@ sudo dnf install libsodium qt5-qtsvg
 Then run Ubuntu binary.
 
 ##### 2.4 Arch
-Install [cutecoin-git](https://aur.archlinux.org/packages/cutecoin-git/) from AUR repository.
+**FIXME** : Install [cutecoin-git](https://aur.archlinux.org/packages/cutecoin-git/) from AUR repository.
 
 #### 3. Follow this tutorial
 
