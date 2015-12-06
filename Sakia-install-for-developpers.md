@@ -7,10 +7,10 @@
  * Restart Conda console then : 
 
 ```
-conda config --add channels inso/channel/cutecoin
+conda config --add channels inso/channel/sakia
 conda config --add channels pyzo
-conda create -n cutecoin-env python=3.4 cx_freeze pyqt5 libsodium=1.0.3
-activate cutecoin-env
+conda create -n sakia-env python=3.4 cx_freeze pyqt5 libsodium=1.0.3
+activate sakia-env
 pip install pylibscrypt
 pip install libnacl
 pip install base58
@@ -20,18 +20,18 @@ pip install jsonschema
 pip install git+https://github.com/ucoin-io/ucoin-python-api.git
 pip install pretenders
 ```
- * To run cutecoin, you have to export the following variable in your conda console : 
+ * To run sakia, you have to export the following variable in your conda console : 
 
 ```
-SET QT_QPA_PLATFORM_PLUGIN_PATH[Path to miniconda]\\envs\\cutecoin-env\\Scripts\\plugins
-SET PYTHONPATH=[Path to cutecoin dir]\\src;%PYTHONPATH%
+SET QT_QPA_PLATFORM_PLUGIN_PATH[Path to miniconda]\\envs\\sakia-env\\Scripts\\plugins
+SET PYTHONPATH=[Path to sakia dir]\\src;%PYTHONPATH%
 ```
 
  * Then : 
 ```
     python gen_resources.py 
     python gen_translations.py
-    python src/cutecoin/main.py
+    python src/sakia/main.py
 ```
 
 ### Pyenv install
@@ -82,7 +82,7 @@ Restart your terminal.
 Run:
 ```bash
 pyenv shell 3.4.3
-pyenv virtualenv cutecoin
+pyenv virtualenv sakia
 ```
 
 #### Prepare pyqt dependencies: 
@@ -92,7 +92,7 @@ To download and extract sip 4.17:
     wget http://sourceforge.net/projects/pyqt/files/sip/sip-4.17/sip-4.17.tar.gz
     tar xzf sip-4.17.tar.gz
     cd sip-4.17/
-    pyenv activate cutecoin
+    pyenv activate sakia
     python configure.py
     make && make install
     pyenv rehash
@@ -102,7 +102,7 @@ To download and extract PyQt 5.5.1:
     wget http://sourceforge.net/projects/pyqt/files/PyQt5/PyQt-5.5.1/PyQt-gpl-5.5.1.tar.gz
     tar xzf PyQt-gpl-5.5.1.tar.gz
     cd PyQt-gpl-5.5.1/
-    pyenv activate cutecoin
+    pyenv activate sakia
 
 On Ubuntu 64bits: `python configure.py --qmake "/usr/lib/x86_64-linux-gnu/qt5/bin/qmake" --verbose`
 
@@ -116,44 +116,44 @@ Check in the output that no error is present about PyQt5.QtSvg, PyQt5.QtWidget, 
     make && make install
     pyenv rehash
 
-#### Build CuteCoin: 
+#### Build Sakia: 
 
-##### Download CuteCoin
+##### Download Sakia
 
     git clone https://github.com/ucoin-io/cutecoin
 
 ##### Go to dev branch
 ```bash
-cd cutecoin && git checkout dev
+cd sakia && git checkout dev
 ```
 
 ##### Configure your PYTHONPATH environment variable
 ```bash
-export PYTHONPATH=${PYTHONPATH}:/YOUR_CUTECOIN_INSTALL_PATH/src:/YOUR_CUTECOIN_INSTALL_PATH/lib
+export PYTHONPATH=${PYTHONPATH}:/YOUR_SAKIA_INSTALL_PATH/src:/YOUR_SAKIA_INSTALL_PATH/lib
 ```
 
-To build cutecoin dependencies, go in cutecoin directory then : 
+To build sakia dependencies, go in sakia directory then : 
 ```
-   pyenv activate cutecoin
+   pyenv activate sakia
    pip install -U git+https://github.com/posborne/dbus-python.git
    pip install --upgrade base58 pylibscrypt libnacl requests quamash notify2 aiohttp pretenders cx_Freeze jsonschema
    pip install git+https://github.com/ucoin-io/ucoin-python-api.git
    pyenv rehash
 ```
 
-##### Run Cutecoin ressources generator
+##### Run Sakia ressources generator
 
     python gen_resources.py 
 
-##### Run Cutecoin translations generator
+##### Run Sakia translations generator
 
     python gen_translations.py
 
-##### Run Cutecoin
+##### Run Sakia
 
-    python src/cutecoin/main.py
+    python src/sakia/main.py
 
-##### Build Cutecoin
+##### Build Sakia
 
     python setup.py build
     cp ~/.pyenv/versions/3.4.3/lib/libpython3.4m.so.1.0 ./build/exe.linux-x86_64-3.4/
@@ -161,4 +161,4 @@ To build cutecoin dependencies, go in cutecoin directory then :
 
 
 #### Tips
-You could find cache repositories on Unix at `~/.conf/cutecoin` and on Windows at `%APPDATA%\cutecoin`.
+You could find cache repositories on Unix at `~/.conf/sakia` and on Windows at `%APPDATA%\sakia`.
