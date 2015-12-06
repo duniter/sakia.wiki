@@ -9,7 +9,7 @@
 ```
 conda config --add channels inso/channel/sakia
 conda config --add channels pyzo
-conda create -n sakia-env python=3.4 cx_freeze pyqt5 libsodium=1.0.3
+conda create -n sakia-env python=3.5 cx_freeze pyqt5 libsodium=1.0.3
 activate sakia-env
 pip install pylibscrypt
 pip install libnacl
@@ -68,8 +68,8 @@ qt5-qtbase-devel qt5-qtsvg-devel
 
 Restart your shell then prepare your virtualenv: 
 
-On GNU/Linux: `PYTHON_CONFIGURE_OPTS="--enable-shared" pyenv install 3.4.3`  
-On MacOS: `env PYTHON_CONFIGURE_OPTS="--enable-framework" pyenv install 3.4.3`
+On GNU/Linux: `PYTHON_CONFIGURE_OPTS="--enable-shared" pyenv install 3.5.0`  
+On MacOS: `env PYTHON_CONFIGURE_OPTS="--enable-framework" pyenv install 3.5.0`
 
 Add in `~/.bash_profile`, in `~/.bashrc` on Fedora:
 ```bash
@@ -81,8 +81,8 @@ export PYENV_ROOT="$HOME/.pyenv"
 Restart your terminal.
 Run:
 ```bash
-pyenv shell 3.4.3
-pyenv virtualenv sakia
+pyenv shell 3.5.0
+pyenv virtualenv sakia-env
 ```
 
 #### Prepare pyqt dependencies: 
@@ -92,7 +92,7 @@ To download and extract sip 4.17:
     wget http://sourceforge.net/projects/pyqt/files/sip/sip-4.17/sip-4.17.tar.gz
     tar xzf sip-4.17.tar.gz
     cd sip-4.17/
-    pyenv activate sakia
+    pyenv activate sakia-env
     python configure.py
     make && make install
     pyenv rehash
@@ -102,7 +102,7 @@ To download and extract PyQt 5.5.1:
     wget http://sourceforge.net/projects/pyqt/files/PyQt5/PyQt-5.5.1/PyQt-gpl-5.5.1.tar.gz
     tar xzf PyQt-gpl-5.5.1.tar.gz
     cd PyQt-gpl-5.5.1/
-    pyenv activate sakia
+    pyenv activate sakia-env
 
 On Ubuntu 64bits: `python configure.py --qmake "/usr/lib/x86_64-linux-gnu/qt5/bin/qmake" --verbose`
 
@@ -134,7 +134,7 @@ export PYTHONPATH=${PYTHONPATH}:/YOUR_SAKIA_INSTALL_PATH/src:/YOUR_SAKIA_INSTALL
 
 To build sakia dependencies, go in sakia directory then : 
 ```
-   pyenv activate sakia
+   pyenv activate sakia-env
    pip install -U git+https://github.com/posborne/dbus-python.git
    pip install --upgrade ucoinpy quamash notify2 pretenders cx_Freeze
    pyenv rehash
