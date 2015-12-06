@@ -137,7 +137,6 @@ To build sakia dependencies, go in sakia directory then :
    pyenv activate sakia
    pip install -U git+https://github.com/posborne/dbus-python.git
    pip install --upgrade ucoinpy quamash notify2 pretenders cx_Freeze
-   pip install 
    pyenv rehash
 ```
 
