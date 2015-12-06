@@ -1,16 +1,16 @@
 > This tutorial was originally written here: http://forum.ucoin.io/t/tutorial-subscribe-to-the-testing-currency/143
 
-Install Cutecoin following the instructions [there.](https://github.com/ucoin-io/cutecoin/wiki/Cutecoin-install)
+Install Sakia following the instructions [there.](https://github.com/ucoin-io/sakia/wiki/Sakia-install)
 
 # Introduction
 
-This subject will be our first tutorial of uCoin dealing with Community integration, using the first graphical client **cutecoin**:
+This subject will be our first tutorial of uCoin dealing with Community integration, using the first graphical client **sakia**:
 
 <img src="http://forum.ucoin.io/uploads/default/80/6462e33b9e2eeec3.png" width="690" height="388">
 
 This tutorial will cover the following steps:
 
-* Installing cutecoin
+* Installing sakia
 * Creating your personal identity
 * Connecting to the network
 * Joining a community
@@ -23,16 +23,16 @@ Feel free to leave comments if you encouter difficulties, have suggestions, or a
 
 Have fun! :)
 
-# Installing cutecoin
+# Installing sakia
 
 ## Download
 
-Have a look at https://github.com/ucoin-io/cutecoin/releases. Choose the one that fits your own environment.
+Have a look at https://github.com/ucoin-io/sakia/releases. Choose the one that fits your own environment.
 
 > Here, we will consider the case of Windows (.exe) version that does not rely on any external library. Windows version can be used "as is".
 
 ## Launch
-Once download is finished, extract the resulting file. Inside the folder, you will find a *cutecoin.exe*. To launch cutecoin, simply click on this file. You should land on the above screenshot of cutecoin home screen.
+Once download is finished, extract the resulting file. Inside the folder, you will find a *sakia.exe*. To launch sakia, simply click on this file. You should land on the above screenshot of sakia home screen.
 
 <img src="http://forum.ucoin.io/uploads/default/81/1c8632118e6cbbdf.png" width="690" height="388"> 
 
@@ -195,8 +195,8 @@ If others do the same for your identity, then you might become a member of the c
 
 # Conclusion
 
-There we are! We have been through the basic steps for creating an identity with cutecoin, express our will to join the community and learned how to certify one's identity.
+There we are! We have been through the basic steps for creating an identity with sakia, express our will to join the community and learned how to certify one's identity.
 
-This topic will be edited several times to reflect the incoming new versions of cutecoin, which will be with no doubt, richer and richer each time to make our life easier.
+This topic will be edited several times to reflect the incoming new versions of sakia, which will be with no doubt, richer and richer each time to make our life easier.
 
 Let's make currencies!
