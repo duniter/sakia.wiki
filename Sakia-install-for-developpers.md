@@ -201,7 +201,7 @@ On Linux, there is a bug with cx_Freeze. We need to copy the .so of python from 
 
 On MacOS, the binary is frozen with the complete path to the python library. We have to change it so that we use the python library local to sakia binary : 
 
-    install_name_tool -change /[Path to your home]/.pyenv/versions/3.5.0/lib/libpython3.5m.dynlib @executable_path/libpython3.54m.dynlib  sakia
+    install_name_tool -change /[Path to your home]/.pyenv/versions/3.5.0/bin/Python  @executable_path/Python   sakia
 
 
 
