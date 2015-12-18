@@ -34,11 +34,13 @@ SET PYTHONPATH=[Path to sakia dir]\\src;%PYTHONPATH%
     python src/sakia/main.py
 ```
 
-### Pyenv install
-#### System dependencies
+### Linux & Macos (Pyenv install)
+#### Linux System dependencies
 ##### Fedora
     sudo dnf install libsodium qt5-qtsvg python3-qt5 qt5-qttools \
-    qt5-qttools-devel python3-qt5-devel qtchooser python3-jsonschema
+    qt5-qttools-devel python3-qt5-devel qtchooser openssl-devel zfstream-devel \
+    readline-devel sqlite-devel gcc-c++ \
+    qt5-qtbase-devel qt5-qtsvg-devel
 
     sudo ln -s /usr/bin/lrelease-qt5 /usr/bin/lrelease
 
@@ -56,20 +58,12 @@ SET PYTHONPATH=[Path to sakia dir]\\src;%PYTHONPATH%
      wget http://archive.ubuntu.com/ubuntu/pool/universe/libs/libsodium/libsodium13_1.0.1-1_i386.deb
      sudo dpkg -i libsodium13_1.0.1-1_i386.deb
 
-#### Install pyenv on your home:
+##### Install pyenv on your home:
+
+* Linux : 
 ```bash
 curl -L https://raw.githubusercontent.com/yyuu/pyenv-installer/master/bin/pyenv-installer | bash
 ```
-* On Fedora
-```bash
-sudo dnf install openssl-devel zfstream-devel readline-devel sqlite-devel gcc-c++ \
-qt5-qtbase-devel qt5-qtsvg-devel
-```
-
-Restart your shell then prepare your virtualenv: 
-
-On GNU/Linux: `PYTHON_CONFIGURE_OPTS="--enable-shared" pyenv install 3.5.0`  
-On MacOS: `env PYTHON_CONFIGURE_OPTS="--enable-framework" pyenv install 3.5.0`
 
 Add in `~/.bash_profile`, in `~/.bashrc` on Fedora:
 ```bash
@@ -79,6 +73,38 @@ eval "$(pyenv init -)"
 export PYENV_ROOT="$HOME/.pyenv"
 ```
 Restart your terminal.
+
+
+#### MacOS system dependencies
+
+Install the following brew packages : 
+```bash
+brew install wget
+## Ensure your brew QT version is up to date. (brew install qt -> qt 4.8)
+brew install qt5
+brew link --force qt5
+## Install pyenv
+brew install pyenv
+brew install pyenv-virtualenv
+```
+
+After installation, you'll need to add :  
+```bash
+eval "$(pyenv init -)"
+eval "$(pyenv virtualenv-init -)"
+```
+to your profile (as stated in the caveats displayed by Homebrew — to display them again, use brew info pyenv). You only need to add that to your profile once.
+
+If you are running El Capitan (MacOS 10.10), you'll need to run `xcode-select --install`
+
+#### Pyenv environment 
+
+##### Build python 3.5.0
+Restart your shell then prepare your virtualenv: 
+
+On GNU/Linux: `PYTHON_CONFIGURE_OPTS="--enable-shared" pyenv install 3.5.0`  
+On MacOS: `env PYTHON_CONFIGURE_OPTS="--enable-framework" pyenv install 3.5.0`
+
 Run:
 ```bash
 pyenv shell 3.5.0
@@ -89,20 +115,24 @@ pyenv virtualenv sakia-env
 
 To download and extract sip 4.17: 
 
-    wget http://sourceforge.net/projects/pyqt/files/sip/sip-4.17/sip-4.17.tar.gz
-    tar xzf sip-4.17.tar.gz
-    cd sip-4.17/
-    pyenv activate sakia-env
-    python configure.py
-    make && make install
-    pyenv rehash
+```bash
+wget http://sourceforge.net/projects/pyqt/files/sip/sip-4.17/sip-4.17.tar.gz
+tar xzf sip-4.17.tar.gz
+cd sip-4.17/
+pyenv activate sakia-env
+python configure.py
+make && make install
+pyenv rehash
+```
 
 To download and extract PyQt 5.5.1: 
 
-    wget http://sourceforge.net/projects/pyqt/files/PyQt5/PyQt-5.5.1/PyQt-gpl-5.5.1.tar.gz
-    tar xzf PyQt-gpl-5.5.1.tar.gz
-    cd PyQt-gpl-5.5.1/
-    pyenv activate sakia-env
+```bash
+wget http://sourceforge.net/projects/pyqt/files/PyQt5/PyQt-5.5.1/PyQt-gpl-5.5.1.tar.gz
+tar xzf PyQt-gpl-5.5.1.tar.gz
+cd PyQt-gpl-5.5.1/
+pyenv activate sakia-env
+```
 
 On Ubuntu 64bits: `python configure.py --qmake "/usr/lib/x86_64-linux-gnu/qt5/bin/qmake" --verbose`
 
@@ -113,8 +143,10 @@ Else: `python configure.py --verbose`
 
 Check in the output that no error is present about PyQt5.QtSvg, PyQt5.QtWidget, PyQt5.QtGui and PyQt5.QtCore builds, then: 
 
-    make && make install
-    pyenv rehash
+```bash
+make && make install
+pyenv rehash
+```
 
 #### Build Sakia: 
 
@@ -132,13 +164,18 @@ cd sakia && git checkout dev
 export PYTHONPATH=${PYTHONPATH}:/YOUR_SAKIA_INSTALL_PATH/src:/YOUR_SAKIA_INSTALL_PATH/lib
 ```
 
-To build sakia dependencies, go in sakia directory then : 
+On Linux, you'll need buildable python-dbus and notify2 :  
+```bash
+pip install -U git+https://github.com/posborne/dbus-python.git
+pip install notify2
 ```
-   pyenv activate sakia-env
-   pip install -U git+https://github.com/posborne/dbus-python.git
-   pip install --upgrade ucoinpy quamash notify2 pretenders cx_Freeze
-   pip install -r requirements.txt --upgrade
-   pyenv rehash
+
+To build sakia dependencies, go in sakia directory then : 
+```bash
+pyenv activate sakia-env
+pip install -r requirements.txt --upgrade
+pip install pretenders cx_Freeze
+pyenv rehash
 ```
 
 ##### Run Sakia ressources generator
