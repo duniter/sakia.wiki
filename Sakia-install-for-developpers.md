@@ -194,7 +194,14 @@ pyenv rehash
 ##### Build Sakia
 
     python setup.py build
-    cp ~/.pyenv/versions/3.4.3/lib/libpython3.4m.so.1.0 ./build/exe.linux-x86_64-3.4/
+
+On Linux, there is a bug with cx_Freeze. We need to copy the .so of python from pyenv to our local directory : 
+
+    cp ~/.pyenv/versions/3.5.0/lib/libpython3.5m.so.1.0 ./build/exe.linux-x86_64-3.5/
+
+On MacOS, the binary is frozen with the complete path to the python library. We have to change it so that we use the python library local to sakia binary : 
+
+    install_name_tool -change /[Path to your home]/.pyenv/versions/3.5.0/lib/libpython3.5m.dynlib @executable_path/libpython3.54m.dynlib  sakia
 
 
 
