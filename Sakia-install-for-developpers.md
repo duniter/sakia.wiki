@@ -28,10 +28,10 @@ SET PYTHONPATH=[Path to sakia dir]\\src;%PYTHONPATH%
 ```
 
  * Then : 
-```
-    python gen_resources.py 
-    python gen_translations.py
-    python src/sakia/main.py
+```batch
+python gen_resources.py 
+python gen_translations.py
+python src/sakia/main.py
 ```
 
 ### Linux & Macos (Pyenv install)
@@ -80,6 +80,7 @@ Restart your terminal.
 Install the following brew packages : 
 ```bash
 brew install wget
+brew install libsodium
 ## Ensure your brew QT version is up to date. (brew install qt -> qt 4.8)
 brew install qt5
 brew link --force qt5
