@@ -187,13 +187,13 @@ pyenv rehash
 
     python gen_translations.py
 
-##### Run Sakia
-
-    python src/sakia/main.py
-
-##### Build Sakia
+##### Build Sakia as a binary
 
     python setup.py build
+
+##### Run Sakia from sources
+
+    cd src && python sakia/main.py
 
 On Linux, there is a bug with cx_Freeze. We need to copy the .so of python from pyenv to our local directory : 
 
