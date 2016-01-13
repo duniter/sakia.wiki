@@ -183,8 +183,9 @@ pyenv rehash
 ##### Build Sakia as a binary
 
 * Note : This does not work anymore on Windows since migration to python 3.5. We will probably migrate to [pyinstaller](https://github.com/pyinstaller/pyinstaller).
-
+```
     python setup.py build
+```
 
 ##### Run Sakia from sources
 
