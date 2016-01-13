@@ -1,29 +1,22 @@
 ### Windows install
 
- * Download and install [vcredist2013](https://www.microsoft.com/fr-fr/download/details.aspx?id=40784)
+ * Download and install [vcredist2015](https://www.microsoft.com/fr-FR/download/details.aspx?id=48145)
  * Download and install [Miniconda](http://conda.pydata.org/miniconda.html).
  * Download and install [Git](https://git-scm.com/) and add the binaries path to your `PATH` variable
+ * Download and install [Qt 5.6 beta](http://download.qt.io/development_releases/qt/5.6/5.6.0-beta/) for your architecture (msvc2015_64 for 64 bits, msvc2015 for 32 bits)
  * Open Conda console then : `conda update --yes conda`
  * Restart Conda console then : 
 
 ```
 conda config --add channels inso/channel/sakia
 conda config --add channels pyzo
-conda create -n sakia-env python=3.5 cx_freeze pyqt5 libsodium=1.0.3
+conda create -n sakia-env python=3.5 pyqt5 libsodium=1.0.3
 activate sakia-env
-pip install pylibscrypt
-pip install libnacl
-pip install base58
-pip install aiohttp
-pip install git+https://github.com/Insoleet/quamash.git@sockets_only
-pip install jsonschema
-pip install git+https://github.com/ucoin-io/ucoin-python-api.git
-pip install pretenders
+pip install -r requirements.txt
 ```
  * To run sakia, you have to export the following variable in your conda console : 
 
 ```
-SET QT_QPA_PLATFORM_PLUGIN_PATH[Path to miniconda]\\envs\\sakia-env\\Scripts\\plugins
 SET PYTHONPATH=[Path to sakia dir]\\src;%PYTHONPATH%
 ```
 
@@ -188,6 +181,8 @@ pyenv rehash
     python gen_translations.py
 
 ##### Build Sakia as a binary
+
+* Note : This does not work anymore on Windows since migration to python 3.5. We will probably migrate to [pyinstaller](https://github.com/pyinstaller/pyinstaller).
 
     python setup.py build
 
