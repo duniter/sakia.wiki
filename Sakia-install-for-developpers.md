@@ -9,10 +9,10 @@
 
 ```
 conda config --add channels inso/channel/sakia
-conda config --add channels pyzo
 conda create -n sakia-env python=3.5 pyqt5 libsodium=1.0.3
 activate sakia-env
 pip install -r requirements.txt
+pip install pyinstaller
 ```
  * To run sakia, you have to export the following variable in your conda console : 
 
@@ -168,7 +168,7 @@ To build sakia dependencies, go in sakia directory then :
 ```bash
 pyenv activate sakia-env
 pip install -r requirements.txt --upgrade
-pip install pretenders cx_Freeze
+pip install pyinstaller
 pyenv rehash
 ```
 
@@ -181,10 +181,8 @@ pyenv rehash
     python gen_translations.py
 
 ##### Build Sakia as a binary
-
-* Note : This does not work anymore on Windows since migration to python 3.5. We will probably migrate to [pyinstaller](https://github.com/pyinstaller/pyinstaller).
 ```
-    python setup.py build
+    pyinstaller sakia.spec
 ```
 
 ##### Run Sakia from sources
