@@ -181,8 +181,13 @@ pyenv rehash
     python gen_translations.py
 
 ##### Build Sakia as a binary
+```sh
+pyinstaller sakia.spec
 ```
-    pyinstaller sakia.spec
+
+##### Run the build of Sakia
+```sh
+./dist/sakia/sakia
 ```
 
 ##### Run Sakia from sources
