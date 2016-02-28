@@ -185,7 +185,7 @@ pyenv rehash
 pyinstaller sakia.spec
 ```
 
-##### Run the build of Sakia
+##### Run Sakia build
 ```sh
 ./dist/sakia/sakia
 ```
