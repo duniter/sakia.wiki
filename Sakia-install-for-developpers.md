@@ -155,7 +155,7 @@ cd sakia && git checkout dev
 
 ##### Configure your PYTHONPATH environment variable
 ```bash
-export PYTHONPATH=${PYTHONPATH}:/YOUR_SAKIA_INSTALL_PATH/src:/YOUR_SAKIA_INSTALL_PATH/lib
+export PYTHONPATH=${PYTHONPATH}:/YOUR_SAKIA_INSTALL_PATH/src
 ```
 
 On Linux, you'll need buildable python-dbus and notify2 :  
