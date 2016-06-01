@@ -96,50 +96,13 @@ If you are running El Capitan (MacOS 10.10), you'll need to run `xcode-select --
 ##### Build python 3.5.0
 Restart your shell then prepare your virtualenv: 
 
-On GNU/Linux: `PYTHON_CONFIGURE_OPTS="--enable-shared" pyenv install 3.5.0`  
-On MacOS: `env PYTHON_CONFIGURE_OPTS="--enable-framework" pyenv install 3.5.0`
+On GNU/Linux: `PYTHON_CONFIGURE_OPTS="--enable-shared" pyenv install 3.5.1`  
+On MacOS: `env PYTHON_CONFIGURE_OPTS="--enable-framework" pyenv install 3.5.1`
 
 Run:
 ```bash
-pyenv shell 3.5.0
+pyenv shell 3.5.1
 pyenv virtualenv sakia-env
-```
-
-#### Prepare pyqt dependencies: 
-
-To download and extract sip 4.17: 
-
-```bash
-wget http://sourceforge.net/projects/pyqt/files/sip/sip-4.17/sip-4.17.tar.gz
-tar xzf sip-4.17.tar.gz
-cd sip-4.17/
-pyenv activate sakia-env
-python configure.py
-make && make install
-pyenv rehash
-```
-
-To download and extract PyQt 5.5.1: 
-
-```bash
-wget http://sourceforge.net/projects/pyqt/files/PyQt5/PyQt-5.5.1/PyQt-gpl-5.5.1.tar.gz
-tar xzf PyQt-gpl-5.5.1.tar.gz
-cd PyQt-gpl-5.5.1/
-pyenv activate sakia-env
-```
-
-On Ubuntu 64bits: `python configure.py --qmake "/usr/lib/x86_64-linux-gnu/qt5/bin/qmake" --verbose`
-
-On Ubuntu 32bits: `python configure.py --qmake "/usr/lib/i386-linux-gnu/qt5/bin/qmake" --verbose`
-
-On Fedora: `python configure.py --qmake "/usr/bin/qmake-qt5" --verbose`  
-Else: `python configure.py --verbose`
-
-Check in the output that no error is present about PyQt5.QtSvg, PyQt5.QtWidget, PyQt5.QtGui and PyQt5.QtCore builds, then: 
-
-```bash
-make && make install
-pyenv rehash
 ```
 
 #### Build Sakia: 
@@ -160,6 +123,7 @@ export PYTHONPATH=${PYTHONPATH}:/YOUR_SAKIA_INSTALL_PATH/src
 
 On Linux, you'll need buildable python-dbus and notify2 :  
 ```bash
+pip install PyQt5
 pip install -U git+https://github.com/posborne/dbus-python.git
 pip install notify2
 ```
