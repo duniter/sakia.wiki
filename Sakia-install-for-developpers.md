@@ -3,7 +3,7 @@
  * Download and install [vcredist2015](https://www.microsoft.com/fr-FR/download/details.aspx?id=48145)
  * Download and install [Miniconda](http://conda.pydata.org/miniconda.html).
  * Download and install [Git](https://git-scm.com/) and add the binaries path to your `PATH` variable
- * Download and install [Qt 5.6 beta](http://download.qt.io/development_releases/qt/5.6/5.6.0-beta/) for your architecture (msvc2015_64 for 64 bits, msvc2015 for 32 bits)
+ * Download and install [Qt 5.6](http://download.qt.io/development_releases/qt/5.6/) for your architecture (msvc2015_64 for 64 bits, msvc2015 for 32 bits)
  * Open Conda console then : `conda update --yes conda`
  * Restart Conda console then : 
 
