@@ -109,7 +109,7 @@ pyenv virtualenv sakia-env
 
 ##### Download Sakia
 
-    git clone https://github.com/ucoin-io/sakia
+    git clone https://github.com/duniter/sakia
 
 ##### Go to dev branch
 ```bash
