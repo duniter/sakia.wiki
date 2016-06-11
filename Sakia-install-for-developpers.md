@@ -123,6 +123,7 @@ export PYTHONPATH=${PYTHONPATH}:/YOUR_SAKIA_INSTALL_PATH/src
 
 On Linux, you'll need buildable python-dbus and notify2 :  
 ```bash
+pyenv activate sakia-env
 pip install PyQt5
 rm ~/.pyenv/versions/sakia-env/bin/pyuic5 # Because of some bug in binary packages we need to remove this
 pip install -U git+https://github.com/posborne/dbus-python.git
@@ -131,7 +132,6 @@ pip install notify2
 
 To build sakia dependencies, go in sakia directory then : 
 ```bash
-pyenv activate sakia-env
 pip install -r requirements.txt --upgrade
 pip install pyinstaller
 pyenv rehash
