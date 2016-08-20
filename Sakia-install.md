@@ -10,6 +10,6 @@ Installation of sakia from the binary releases...
 
 #### 3. Follow this tutorial
 
- http://forum.ucoin.io/t/tutorial-subscribe-to-the-testing-currency/143
+https://forum.duniter.org/t/join-our-new-testnet-currency/813
 
 and enjoy free money!
