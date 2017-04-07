@@ -13,3 +13,21 @@ Installation of sakia from the binary releases...
 https://forum.duniter.org/t/join-our-new-testnet-currency/813
 
 and enjoy free money!
+
+#### 4. For Linux Debian / Ubuntu users, command line installation : 
+
+Remove old version of Sakia installed as a .deb package : 
+
+> $sudo dpkg -r sakia-linux
+
+Get the latest release (here 0.31.4 example) : 
+
+> $wget https://github.com/duniter/sakia/releases/download/0.31.4/sakia-linux.deb
+
+Install new version : 
+
+> $sudo dpkg -i sakia-linux.deb
+
+Launch Sakia : 
+
+> sakia
