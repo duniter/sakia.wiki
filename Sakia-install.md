@@ -18,7 +18,7 @@ and enjoy free money!
 
 Remove old version of Sakia installed as a .deb package : 
 
-> $sudo dpkg -r sakia-linux
+> $sudo dpkg -r sakia
 
 Get the latest release (here 0.31.4 example) : 
 
