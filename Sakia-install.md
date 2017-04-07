@@ -30,4 +30,4 @@ Install new version :
 
 Launch Sakia : 
 
-> sakia
+> $sakia
